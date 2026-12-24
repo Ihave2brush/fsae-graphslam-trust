@@ -1,0 +1,327 @@
+# Layer 0｜FSAE 2027 規則基準、模擬定義與賽道設定（已拍板定案版本）
+# 本設定檔明確區分「2027 官方規則數值」與「工程／模擬假設」；未經實車標定之項目不得視為實車量測結果。
+schema_version: "1.2"
+checked_on: "2026-12-16"
+
+rule_baseline:
+  driverless_supplement:
+    document: FSAE_Driverless_2027_V1.pdf
+    version: "1.0"
+    date: "2026-10-07"
+  main_rules:
+    document: FSAE_Rules_2027_V1.pdf
+    version: "1.0"
+    date: "2026-09-01"
+  notes:
+    - "FSAE 2027 規則與 Driverless Supplement 2027 V1 均未規定一般 Autocross／Trackdrive 雙邊界角錐的縱向間距，亦無「角錐兩兩間距 3 m」之條款。"
+    - "規則中的 3 m／3.0 m 指賽道最小淨寬（DD.4.4.1.c）與 Skidpad 行駛通道寬度（D.10.1.1、D.10.1.3.a）。"
+
+conventions:
+  frame: right_handed_2d
+  axes: {forward: "+x", left: "+y", yaw: "ccw_positive"}
+  units: {length: "m", angle: "rad", time: "s"}
+  yaw_wrapping: "[-pi, pi)"
+  anchor_pose: [0.0, 0.0, 0.0]
+  width_definition: "clear_width_m 為左右邊界角錐底座內緣距離（對齊 D.9.1.2）；centerline_cone_width_m = clear_width_m + small_cone_width_m。"
+
+cone_specs:
+  # DD.1.1 & DD.1.3.2
+  small_cone_footprint_m: [0.228, 0.228]
+  small_cone_height_m: 0.325
+  large_cone_footprint_m: [0.285, 0.285]
+  large_cone_height_m: 0.505
+  types:
+    blue_small: {role: left_track_border, stripe: single_white, wemas_part: "400.000043.00.00"}
+    yellow_small: {role: right_track_border, stripe: single_black, wemas_part: "400.000013.01.10"}
+    orange_small: {role: entry_exit_lanes, stripe: single_white, wemas_part: "400.000013.00.00"}
+    orange_large: {role: start_finish_timekeeping, stripe: dual_white, wemas_part: "307.610500.00.00"}
+
+autocross_trackdrive_rule_bounds:
+  # DD.4.4.1, DD.4.4.3-4, DD.4.6.3, D.11.1.1.d
+  max_straight_length_m: 80.0
+  min_clear_width_m: 3.0
+  engineering_clear_width_range_m: [3.0, 4.5]
+  min_required_turning_diameter_m: 9.0  # DD.4.4.1.d 未指定量測基準
+  min_outside_turning_diameter_m: 9.0  # D.11.1.1.d 母規髮夾彎外徑
+  lap_length_range_m: [200.0, 500.0]
+  staging_front_wheels_behind_start_m: 6.0
+  finish_stop_distance_m: 30.0
+  min_avg_speed_laps_1_to_3_mps: 2.5
+  min_avg_speed_laps_4_to_10_mps: 3.5
+  cone_spacing_rule_status: unspecified_in_fsae_2027
+
+sensor:
+  camera_config_ref: configs/camera_vcm_ar0234_s83.yaml
+  model: VCM-AR0234-C-S83-IR
+  horizontal_fov_deg: 73.4
+  fov_tolerance_percent: 5.0
+  # 相機接近車輛中央（主防滾架／車體中心附近，DT.2.4.2 許可包絡內），受車鼻與垂直視角影響設近端盲區 1.5 m
+  extrinsics_vehicle_to_sensor_xy_yaw: [0.0, 0.0, 0.0]
+  range_assumptions_m:
+    r_min: 1.5
+    r_max_nominal: 20.0
+    r_max_sweep: [15.0, 20.0, 25.0]
+  visibility_check_basis: noiseless_ground_truth_body_frame
+  observation_alignment: aligned_to_pose_nodes
+  sampling_rate_hz: 30.0
+  obs_stride: 1
+  first_edition_simplifications:
+    known_data_association: true
+    static_landmarks: true
+    occlusion_enabled: false
+    dropout_enabled: false
+    false_positives_enabled: false
+    latency_s: 0.0
+
+noise_scenarios:
+  status: engineering_assumption_pending_calibration
+  primary_observation_model: cartesian
+  range_bearing_extension: deferred_after_core_mvp
+  odometry:
+    # 以連續時間／距離隨機遊走係數定義，於定速 10 m/s @ 30 Hz 下每步 Q_i 嚴格相同，變速時依 ds, dt 一致縮放
+    mode: continuous_random_walk_scaled
+    sigma_x_rw_m_per_sqrt_m: 0.025
+    sigma_y_rw_m_per_sqrt_m: 0.012
+    sigma_psi_rw_rad_per_sqrt_s: 0.012
+    nominal_step_30hz_10mps_std_xy_yaw: [0.014433756729740644, 0.006928203230275509, 0.0021908902300206645]
+  observation_modes:
+    constant_cartesian:
+      model: cartesian
+      role: theoretical_baseline
+      description: "固定常數 Cartesian 協方差（基線，便於觀察 S*q 槓桿臂效應）"
+      sigma_xy_m: [0.08, 0.05]
+    distance_dependent_cartesian:
+      model: cartesian
+      role: primary_bev_model
+      description: "距離相依 BEV+IMU 假設雜訊（縱向依俯仰幾何 r^2 放大，對齊隊內穩定度區間）"
+      sigma_x_formula: "0.012 + 0.0005 * r^2"
+      sigma_y_formula: "0.010 + 0.00015 * r^2"
+      sigma_x_coeffs: [0.012, 0.0, 0.0005]
+      sigma_y_coeffs: [0.010, 0.0, 0.00015]
+      noise_scale_multipliers: [0.5, 1.0, 2.0]
+    imu_pitch_modulated_cartesian:
+      model: cartesian
+      role: optional_braking_pitch_extension
+      description: "高動態加減速／IMU 變化率時透過膨脹 R_k(r, t) 降低高俯仰率幀的資訊權重，而非在 P1 外加啟發懲罰"
+      sigma_x_extra_formula: "k_pitch * r^2 * abs(pitch_rate_or_ax_proxy)"
+      status: optional_extension_for_variable_speed_tracks
+
+tracks:
+  tier0_micro_verification:
+    - id: T0-2p2c
+      purpose: "P2 手算與全設計行列式／最小特徵值核對"
+      poses: 2
+      landmarks: 2
+      candidate_observations: 4
+    - id: T0-3p2c
+      purpose: "P1-JAC 殘差、Jacobian 有限差分與退化秩檢核（含非零航向與跨 +/-pi）"
+      poses: 3
+      landmarks: 2
+    - id: T0-small-straight-vs-curve
+      purpose: "P3-EXACT 小圖窮舉全域最佳值比對（K <= 18）"
+      max_candidate_observations: 18
+
+  tier1_curvature_isolation:
+    description: "固定 15 m 進彎前導直段 + 35 m 測試弧段（總長 50 m）、寬度、車速 10 m/s、30 Hz 與角錐數，單獨掃描彎道有號曲率；另設 6 m 稀疏直線作間距對照"
+    shared_defaults:
+      entry_straight_m: 15.0
+      arc_length_m: 35.0
+      total_length_m: 50.0
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 3.5
+      cone_placement_mode: centerline_arclength
+      speed_mps: 10.0
+      pose_rate_hz: 30.0
+      cone_types: {left: blue_small, right: yellow_small}
+    variants:
+      - {id: T1-S0, turn_direction: straight, curvature_inv_m: 0.0, centerline_radius_m: null, cone_spacing_m: 3.5}
+      - {id: T1-L-R20, turn_direction: left, curvature_inv_m: 0.05, centerline_radius_m: 20.0}
+      - {id: T1-R-R20, turn_direction: right, curvature_inv_m: -0.05, centerline_radius_m: 20.0}
+      - {id: T1-L-R12, turn_direction: left, curvature_inv_m: 0.08333333333333333, centerline_radius_m: 12.0}
+      - {id: T1-R-R12, turn_direction: right, curvature_inv_m: -0.08333333333333333, centerline_radius_m: 12.0}
+      - {id: T1-L-R9p125, turn_direction: left, curvature_inv_m: 0.1095890410958904, centerline_radius_m: 9.125, note: "對齊 D.10.1.1 Skidpad 中心線半徑"}
+      - {id: T1-R-R9p125, turn_direction: right, curvature_inv_m: -0.1095890410958904, centerline_radius_m: 9.125, note: "對齊 D.10.1.1 Skidpad 中心線半徑"}
+      - {id: T1-L-R6, turn_direction: left, curvature_inv_m: 0.16666666666666666, centerline_radius_m: 6.0}
+      - {id: T1-R-R6, turn_direction: right, curvature_inv_m: -0.16666666666666666, centerline_radius_m: 6.0}
+    sparse_straight_comparison:
+      id: T1-S0-6m
+      turn_direction: straight
+      curvature_inv_m: 0.0
+      total_length_m: 50.0
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 6.0
+      speed_mps: 10.0
+      pose_rate_hz: 30.0
+      note: "對齊 D.9.1.3 直線 6 m 錐距，與同長 3.5 m 直線 T1-S0 直接比較稀疏／密集差異"
+
+  tier2_official_2027_layouts:
+    rule_accel_2027:
+      rule_refs: ["D.9.1", "DD.4.2"]
+      course_length_m: 75.0
+      min_clear_width_m: 4.9
+      centerline_cone_width_m: 5.128
+      cone_spacing_m: 6.0
+      speed_mps: 10.0
+      pose_rate_hz: 30.0
+      staging_front_behind_start_m: 0.30
+      finish_stop_max_m: 75.0
+      include_start_finish_large_orange_cones: true
+      purpose: "官方 75 m / 4.9 m 淨寬 / 6 m 錐距直線場地基準"
+    rule_skidpad_2027:
+      rule_refs: ["D.10.1", "DD.4.3"]
+      status: optional_benchmark
+      circle_centers_apart_m: 18.25
+      inner_circle_diameter_m: 15.25
+      outer_circle_diameter_m: 21.25
+      driving_path_width_m: 3.0
+      centerline_radius_m: 9.125
+      inner_circle_cones_each: 17
+      outer_circle_cones_each: 13
+      entry_exit_lane_width_m: 3.0
+      speed_mps: 10.0
+      pose_rate_hz: 30.0
+      staging_front_behind_start_m: 15.0
+      finish_stop_max_m: 25.0
+      purpose: "選配官方 8 字雙圓定曲率與重複重訪（閉環）基準"
+
+  tier2_design:
+    primary_cases: [E4-A, E4-B, E4-C, E4-D]
+    stress_cases: [E4-X1, E4-X2]
+    first_turn_signs: [1, -1]  # 同時反轉整段有號曲率
+    cone_placement_mode: centerline_arclength
+    primary_diameter_basis: centerline  # 保守工程假設
+    max_lateral_accel_mps2: 14.715
+
+  tier2_canonical_elements:
+    - id: T2-Hairpin-R4p5
+      case: E4-A
+      rule_refs: ["DD.4.4.1.a", "DD.4.4.1.d", "DD.4.4.1.b", "DD.4.4.1.c", "D.11.1.1.d"]
+      description: "15 m 進彎直段 + 180 度中心半徑 4.5 m 髮夾彎 + 15 m 出彎直段"
+      entry_exit_straight_m: 15.0
+      turn_angle_deg: 180.0
+      centerline_radius_m: 4.5
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 3.5
+      pose_rate_hz: 30.0
+      speed_profile:
+        mode: curvature_limited
+        straight_speed_mps: 10.0
+        max_lateral_accel_mps2: 14.715
+        min_corner_speed_mps: 8.137413594
+    - id: T2-Chicane
+      case: E4-B
+      rule_refs: ["DD.4.4.1.a", "DD.4.4.1.d", "DD.4.4.1.b", "DD.4.4.1.c"]
+      description: "15 m 進彎直段 + 定速 S 彎（回正航向，保留橫向偏移） + 出彎直段"
+      entry_straight_m: 15.0
+      exit_straight_m: 10.0
+      arc_angle_deg: 60.0
+      turn_signs: [1, -1]
+      centerline_radius_m: 8.0
+      transition_straight_m: 4.0
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 3.5
+      speed_mps: 10.0
+      pose_rate_hz: 30.0
+    - id: T2-Decreasing-Radius-135
+      case: E4-C
+      rule_refs: ["DD.4.4.1.a", "DD.4.4.1.d", "DD.4.4.1.b", "DD.4.4.1.c"]
+      description: "15 m 進彎直段 + 135 度漸縮彎（曲率由 0.05 平滑遞增至 0.20 m^-1）"
+      entry_straight_m: 15.0
+      arc_length_m: 18.84955592153876
+      turn_angle_deg: 135.0
+      curvature_profile: linear_in_arclength
+      curvature_start_inv_m: 0.05
+      curvature_end_inv_m: 0.20
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 3.5
+      pose_rate_hz: 30.0
+      speed_profile:
+        mode: curvature_limited
+        straight_speed_mps: 10.0
+        max_lateral_accel_mps2: 14.715
+        min_corner_speed_mps: 8.577587073
+    - id: T2-Multiple-Turns
+      case: E4-D
+      rule_refs: ["DD.4.4.1.a", "DD.4.4.1.b", "DD.4.4.1.c", "DD.4.4.1.d"]
+      description: "三段相切圓弧連續換向，依序為左、右、左，另做鏡射"
+      entry_straight_m: 15.0
+      exit_straight_m: 10.0
+      arcs:
+        - {radius_m: 12.0, signed_angle_deg: 45.0}
+        - {radius_m: 8.0, signed_angle_deg: -90.0}
+        - {radius_m: 6.0, signed_angle_deg: 45.0}
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 3.5
+      pose_rate_hz: 30.0
+      speed_profile:
+        mode: curvature_limited
+        straight_speed_mps: 10.0
+        max_lateral_accel_mps2: 14.715
+        min_corner_speed_mps: 9.396275858019495
+    - id: T2-Hairpin-9mOD
+      case: E4-X1
+      rule_refs: ["DD.4.4.1.a", "DD.4.4.1.d", "DD.4.4.1.b", "DD.4.4.1.c", "D.11.1.1.d"]
+      description: "15 m 進彎直段 + 180 度極小半徑髮夾彎（9 m 外側直徑下限）+ 15 m 出彎直段"
+      entry_exit_straight_m: 15.0
+      turn_angle_deg: 180.0
+      centerline_radius_m: 3.0
+      clear_width_m: 3.0
+      centerline_cone_width_m: 3.228
+      cone_spacing_m: 3.5
+      pose_rate_hz: 30.0
+      speed_profile:
+        mode: curvature_limited
+        straight_speed_mps: 10.0
+        max_lateral_accel_mps2: 14.715
+        min_corner_speed_mps: 6.644170377
+    - id: T2-Decreasing-Radius
+      case: E4-X2
+      rule_refs: ["DD.4.4.1.a", "DD.4.4.1.d", "DD.4.4.1.b", "DD.4.4.1.c"]
+      description: "15 m 進彎直段 + 35 m 漸縮彎（曲率由 0.05 平滑遞增至 0.20 m^-1）"
+      entry_straight_m: 15.0
+      arc_length_m: 35.0
+      turn_angle_deg: 250.66903536973516
+      curvature_profile: linear_in_arclength
+      curvature_start_inv_m: 0.05
+      curvature_end_inv_m: 0.20
+      clear_width_m: 3.5
+      centerline_cone_width_m: 3.728
+      cone_spacing_m: 3.5
+      pose_rate_hz: 30.0
+      speed_profile:
+        mode: curvature_limited
+        straight_speed_mps: 10.0
+        max_lateral_accel_mps2: 14.715
+        min_corner_speed_mps: 8.577587073
+
+  tier3_holdout_track:
+    id: T3-Autocross-Holdout-2027
+    rule_refs: ["DD.4.4.1", "DD.4.4.3", "DD.4.4.4", "DD.4.6.3"]
+    status: reserved_holdout_for_P4_TRACK
+    target_lap_length_m: 240.0
+    max_straight_length_m: 45.0
+    clear_width_range_m: [3.0, 4.5]
+    min_centerline_radius_m: 4.5
+    cone_spacing_m: 3.5
+    pose_rate_hz: 30.0
+    include_staging_straight_m: 6.0
+    include_start_finish_large_orange_cones: true
+    required_elements:
+      - start_finish_straight
+      - chicane
+      - decreasing_radius_turn
+      - hairpin
+      - closed_loop_revisit
+    speed_profiles:
+      curvature_limited:
+        min_speed_mps: 6.644
+        max_straight_speed_mps: 12.0
+        max_lateral_accel_mps2: 14.715
+      constant_exploration:
+        speed_mps: 10.0

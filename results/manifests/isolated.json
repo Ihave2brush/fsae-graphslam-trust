@@ -1,0 +1,3038 @@
+{
+  "M1": {
+    "source": "20261217-trust-formal/V5/T3-Autocross-Holdout-2027__isolated__18011/M1-GN-fixed.json.gz",
+    "sha256": "7cf7be9a3a878a8c85d6fdfa0bc39a59138c41306fc543f33c58523d286994a4",
+    "graph": [
+      "T3-Autocross-Holdout-2027",
+      "isolated",
+      18011
+    ],
+    "hash": "6f8203f0dc2c2b365ae2f92f51d78c13ffca8a4a7cb1242f87197db5ae9e529c",
+    "rows": [
+      {
+        "frame": 0,
+        "reason": "timeline",
+        "iterations": null,
+        "initial": null,
+        "map": null,
+        "position": null
+      },
+      {
+        "frame": 5,
+        "reason": "step",
+        "iterations": 5,
+        "initial": "8f82d164045a85ad611c5bd6eab45a7d0fc42fad3410efcefdd1f3c3af86d964",
+        "map": 0.8111077188366556,
+        "position": 0.01773841371672504
+      },
+      {
+        "frame": 10,
+        "reason": "step",
+        "iterations": 5,
+        "initial": "6a910e7204f71e1f446397e032cd4132cbaba5a657f030337896e501dae4e927",
+        "map": 0.7338812480213751,
+        "position": 0.03199369560085277
+      },
+      {
+        "frame": 15,
+        "reason": "step",
+        "iterations": 5,
+        "initial": "60a0753e7f927fac6213636a603a2272ccc19932c655915768b57e5f6c16b644",
+        "map": 0.6093999680810048,
+        "position": 0.043675559544954064
+      },
+      {
+        "frame": 20,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "8e5a9c467f92628a5cd71750ace6ff4d52f4cff9596a675b01110c5e2cf55990",
+        "map": 0.4592997617950548,
+        "position": 0.062452665300931395
+      },
+      {
+        "frame": 25,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "c8e0b92698cde80454e1bc82eb01d3968d16a7b187132457d02d1d75350b41f7",
+        "map": 0.5394416865807913,
+        "position": 0.08267766440500843
+      },
+      {
+        "frame": 30,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "213c68d0fe2ac32f0df64045928906a22c763e5d4e742bd4b29013aa54d5677c",
+        "map": 0.7311267812907065,
+        "position": 0.11969218843438377
+      },
+      {
+        "frame": 35,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "2b1463723180aac7e054eed9a580936603b56c2b58b269f680807e3cc8ad8504",
+        "map": 0.6093705003770774,
+        "position": 0.1543634449319044
+      },
+      {
+        "frame": 40,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "2f564cc9dcd82ee805bcb632ffbb50b59909eec096bb4f93cc2077bbdc8c97f5",
+        "map": 0.6702694269634698,
+        "position": 0.1930855392602287
+      },
+      {
+        "frame": 45,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "9d888d5dc6ac506df0d186c67f0b1adb9076ab2accf6eed390b91162129f40d1",
+        "map": 0.5865440643820762,
+        "position": 0.22712534079327046
+      },
+      {
+        "frame": 50,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "a28798cf699b529d1de1dc9ae851877e88bcdb948aee7581c3e6a9f1e486248a",
+        "map": 0.638303586161856,
+        "position": 0.26564773297255573
+      },
+      {
+        "frame": 55,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "bcddaa726b95423f9974e33cdd805e4cb3e744783558d9a37a3798cc2273f279",
+        "map": 0.72129496116637,
+        "position": 0.296651300305685
+      },
+      {
+        "frame": 60,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "a58a13a9756ce9b60dd53e0995de377b6ce1ad0e6b430792fbeaac76b8c8b8a2",
+        "map": 0.8050262303660578,
+        "position": 0.3284771304026517
+      },
+      {
+        "frame": 65,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "3459c886067fcd1b097e3cfe9af2cbc5e3fb5689b618a779db6661dc67288d40",
+        "map": 0.6403171981316902,
+        "position": 0.36159728031080607
+      },
+      {
+        "frame": 70,
+        "reason": "step",
+        "iterations": 8,
+        "initial": "ff08163288e6b5a2599061f5cca63adecae0f48947c44cdf63aa7c6dc4f91eda",
+        "map": 0.6945300928383624,
+        "position": 0.38896688170448845
+      },
+      {
+        "frame": 75,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "81855d4b63dce0f9209fde75b8e4ee56882d11854da1b52b4f6162b23e4add10",
+        "map": 0.6932684815623493,
+        "position": 0.42483329397917324
+      },
+      {
+        "frame": 80,
+        "reason": "step",
+        "iterations": 8,
+        "initial": "a2bb3663be0e2fdbea3ce44c9b230fdbe1492bd0f180b8987afa9e5c347c96f7",
+        "map": 0.8710382267606379,
+        "position": 0.45829651229650814
+      },
+      {
+        "frame": 85,
+        "reason": "step",
+        "iterations": 8,
+        "initial": "c7f861df095153603b972c918cb792deb8442059585c4f4ce5950afe5e20fe6a",
+        "map": 0.8059401638996093,
+        "position": 0.4956989942065133
+      },
+      {
+        "frame": 90,
+        "reason": "step",
+        "iterations": 8,
+        "initial": "8f2ca0f89295bc5fcaada839607b67785f7894cbfd521609d01bd4fb1dc2b210",
+        "map": 0.7598441208594034,
+        "position": 0.5347177892634998
+      },
+      {
+        "frame": 95,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "ab5c7dd9cbb1d3a006cd55b31f4cf8691b1ae1deeba971699b4de992b8b847a2",
+        "map": 0.7416016234808186,
+        "position": 0.5682355838728027
+      },
+      {
+        "frame": 100,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "37caf8b3f994af33236ad00f9d66bac3745ad1c7a814c52c9f2292eeabfe5e82",
+        "map": 0.9581322825798666,
+        "position": 0.6014963649635555
+      },
+      {
+        "frame": 105,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "b6b6739840a7f3f0ad88f8697005a68663522f7b7fb5b3707eb38fcb433a8602",
+        "map": 0.9890919750671785,
+        "position": 0.6316889949941127
+      },
+      {
+        "frame": 110,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "2d7d8b55202cc34c6ba5a7db05e4af7839b14b0dd59c43a2369b3b1e234f713a",
+        "map": 0.9540529883867016,
+        "position": 0.6606228877841823
+      },
+      {
+        "frame": 115,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "22f33cc47ad8bd88fcaad6827602988a98982384febeff7755229a4e3ae39356",
+        "map": 0.934460483347436,
+        "position": 0.6888882625513811
+      },
+      {
+        "frame": 120,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "c28eef682abb69825931a652b60209c5f98203a20ae9292a5910532da46c4d42",
+        "map": 0.9094275640150051,
+        "position": 0.7175611946547208
+      },
+      {
+        "frame": 125,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "d350cbcbe1bc528dc2ba0e32f6e60b23d83ef02afb440d487fa181fb8218a7eb",
+        "map": 0.9613599596786302,
+        "position": 0.7496951480288983
+      },
+      {
+        "frame": 130,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "f3398a62004418c6791e15f512dc1aa60387f886897bf04189a805e70c250a3b",
+        "map": 1.009678599987406,
+        "position": 0.7805364551963309
+      },
+      {
+        "frame": 135,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "cfee8b44b0534b171b6a6621f5c8d0df15a30c2c063e830e72608d795c5eb359",
+        "map": 1.1319858190198917,
+        "position": 0.8094256190421093
+      },
+      {
+        "frame": 140,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "4ea3c7fba3b53d516430db154a72046271d51ef742162cdc48a2323270f51755",
+        "map": 1.0476432992930806,
+        "position": 0.8361718427053514
+      },
+      {
+        "frame": 145,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "a08678c13fab69937959d503da95fb2e5a918bf99a0b05f7d3793bd143212c8f",
+        "map": 1.0850677676460174,
+        "position": 0.86270507503491
+      },
+      {
+        "frame": 150,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "8b182231369510c4fb7daafe5fb07403a7de0c1564a7530e1c57621894cbb6d4",
+        "map": 1.0866254987535202,
+        "position": 0.8879182571175054
+      },
+      {
+        "frame": 155,
+        "reason": "step",
+        "iterations": 6,
+        "initial": "b806789d95aba217c1111ae312d47a6d4660c0c71635d94736e2cf676baa806c",
+        "map": 1.1312296715645436,
+        "position": 0.9146352834228906
+      },
+      {
+        "frame": 160,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "128eacadec2a8e3702033947d6171b94d4c6280d781d2a846fd872ec6677e94b",
+        "map": 1.26735947474169,
+        "position": 0.9400276983961189
+      },
+      {
+        "frame": 165,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "e21048e467ad2726db3bbcef8623236e143a41bd9b5afd5d5dfa678381e1d8f7",
+        "map": 1.1850949288599668,
+        "position": 0.9655961209931043
+      },
+      {
+        "frame": 170,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "58189f697126bb5500522397da239e3766d610bdc5efc0a847c8217bf24b2dfe",
+        "map": 1.200613650218345,
+        "position": 0.992962135191477
+      },
+      {
+        "frame": 175,
+        "reason": "step",
+        "iterations": 7,
+        "initial": "ac592223906276233dece7897ad81d79b1fe1dbe5968da8d87614bf5e9defe7d",
+        "map": 1.2652741806088352,
+        "position": 1.0199361588034186
+      },
+      {
+        "frame": 180,
+        "reason": "step",
+        "iterations": 8,
+        "initial": "42f1c2df0012e471a9535919fec10bd2eac00756b955ced21768b1824ec2cab5",
+        "map": 1.2656171447845843,
+        "position": 1.0487819465693193
+      },
+      {
+        "frame": 185,
+        "reason": "step",
+        "iterations": 8,
+        "initial": "52c89712958a577538bee1f781af2a5415e54fb17105b3f8dca0c604a605a558",
+        "map": 1.2503626541980115,
+        "position": 1.0760799043841054
+      },
+      {
+        "frame": 190,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "371a61acb91b178765cf7a5335dfb853eb05207f48b24caa72fab5eb7546743a",
+        "map": 1.2742248944475087,
+        "position": 1.1020361456508934
+      },
+      {
+        "frame": 195,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "7facacf462f80ec755055ef03bbaeba350399b2dc5b66b1a4fc05bd83f654507",
+        "map": 1.3212992684888818,
+        "position": 1.128670987895844
+      },
+      {
+        "frame": 200,
+        "reason": "step",
+        "iterations": 9,
+        "initial": "29f88c81f45d995abb2459c762e72f0f178ff41f9c814e9481ec3ef69e432337",
+        "map": 1.3279960656451384,
+        "position": 1.1552956743682747
+      },
+      {
+        "frame": 205,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "64b28ac831366533998eca4ba0303d6d6340ab00618358dd1fe70fa3fc85ea2d",
+        "map": 1.334179395822371,
+        "position": 1.1830593862497403
+      },
+      {
+        "frame": 210,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "623a15be5ff38acdfddd58a123147391af2f88fc4ae0e0ad192c660010805c24",
+        "map": 1.3504019294473166,
+        "position": 1.2102046910624935
+      },
+      {
+        "frame": 215,
+        "reason": "step",
+        "iterations": 9,
+        "initial": "ffcd4485ed1a2dc1b480f3f938182e496d2eaff68c84ae3e54b885154ec7c542",
+        "map": 1.3687860811527979,
+        "position": 1.2410123838482565
+      },
+      {
+        "frame": 220,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "a49b62f2a834481e3a8b60c250750b4598baeb91c1197db4a10a6f8fa1cbd6aa",
+        "map": 1.3619663640500985,
+        "position": 1.2711602193313203
+      },
+      {
+        "frame": 225,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "1cec5494cde59db5a14a9c29d802d52446a1f75c9a1b4ede6e87fa73dd88c21a",
+        "map": 1.4398165610985665,
+        "position": 1.3053547029925994
+      },
+      {
+        "frame": 230,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "244f70bdde1d6bad7559e719448d0dcc90470e05b98d3d86e2a07565574c21c4",
+        "map": 1.4034932392444057,
+        "position": 1.3363852226586388
+      },
+      {
+        "frame": 235,
+        "reason": "step",
+        "iterations": 13,
+        "initial": "6fb9cf8f3a0a5d5e4a6133b49a99c6f70dd644b91454d55372c56447a1bf7c96",
+        "map": 1.4525008743045864,
+        "position": 1.3649404626156871
+      },
+      {
+        "frame": 240,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "ddec273cc762635942387085404f506520bd7c341a9a432a75f545ba969e746d",
+        "map": 1.4041371203686759,
+        "position": 1.3892441252904935
+      },
+      {
+        "frame": 245,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "c6d34d3f98b3afc338a5a9c91943dbe6315a0a036425ae23317c354fb39b5461",
+        "map": 1.3905327977010231,
+        "position": 1.4115541506373606
+      },
+      {
+        "frame": 250,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "dd5f3f9ff2c5984a0d564d40091d52e9f41f902d899df4009a3feef1e85447b2",
+        "map": 1.4282140080841257,
+        "position": 1.430292912669373
+      },
+      {
+        "frame": 255,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "d9f24871a878cf1070c191b6e6bb94cc661d69b64f5253d560fe07eec63f2af7",
+        "map": 1.3998547834301445,
+        "position": 1.4439379899109916
+      },
+      {
+        "frame": 260,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "cd252eff64f04fe7436d684db88d65f4d2d93e110aa5ad64c7a59db514e1348a",
+        "map": 1.4110605218269527,
+        "position": 1.459888318873379
+      },
+      {
+        "frame": 265,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "b40727ce815e887e004ccc1fc2326c5d81973900e5ea61d619412ab8edd8a221",
+        "map": 1.433614084628639,
+        "position": 1.471529969860432
+      },
+      {
+        "frame": 270,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "a23d25ecd4db79a3aab4fe7969388438a707c9b0cd64162b5dba78e157df98e0",
+        "map": 1.5039528074341295,
+        "position": 1.4793474865940135
+      },
+      {
+        "frame": 275,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "5924ae8ee58e2d479ce5a04da8018a9b71a061209358e6fabf23be22dfb61663",
+        "map": 1.6422555262953538,
+        "position": 1.485828499925862
+      },
+      {
+        "frame": 280,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "d5cb468abb23b8884b822fb1dd6af78743e08b6394eee25532ea5703e9b26ddc",
+        "map": 1.7100690922550457,
+        "position": 1.4917282874118674
+      },
+      {
+        "frame": 285,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "b44aa968981961bf29c380c5cde538e4dc4ffcfd9b612c6a1b911951b9cfc671",
+        "map": 1.8420584274724636,
+        "position": 1.496254793661494
+      },
+      {
+        "frame": 290,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "9f53a0caeeff63bddf59fc86faceb8cec7435e00d6e98e7c24b0d46a9bb6887e",
+        "map": 2.0359270886477803,
+        "position": 1.5004428930286353
+      },
+      {
+        "frame": 295,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "1383a1bbbe69f04bb345afb40cb90dfb0aa8a8bb6c9ee9cc722d4a2f1e397271",
+        "map": 2.0389529407833495,
+        "position": 1.5078403528368238
+      },
+      {
+        "frame": 300,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "ad379949c35c1b13b57adcb0f8f897ed6c4c3e268df1fd7b223844cfe02436c6",
+        "map": 2.268019098591339,
+        "position": 1.5187932189701507
+      },
+      {
+        "frame": 305,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "8e8563b1aa75320acc7c6ce6ab5557f929768180b99c8ce0708ca5f725a50eda",
+        "map": 2.262879357378825,
+        "position": 1.5354490384110444
+      },
+      {
+        "frame": 310,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "7d8a435e6a0323b3e5075e80f18fd476d4d46d1d6d86679b07ad4997b663dc11",
+        "map": 2.528266300443396,
+        "position": 1.5613425955115678
+      },
+      {
+        "frame": 315,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "8a535abb0e6a533a9c2047537a176c5e054484c61e09f54f15de637ff69fe37d",
+        "map": 2.67832286302537,
+        "position": 1.5981133362904214
+      },
+      {
+        "frame": 320,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "5000090d6346f2975b338e64db7c4488f95057f202604c645d174537eb9fe9e8",
+        "map": 2.841507469863974,
+        "position": 1.6504419396620484
+      },
+      {
+        "frame": 325,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "32404bca522b8fcdb083a77b7d5a33c10dde092c5a8d22523d6b6a7b125c4ff9",
+        "map": 2.9842242171579287,
+        "position": 1.716746130340087
+      },
+      {
+        "frame": 330,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "a2b1440fc2ba4b3ef0220df9e659b0257e6323dfba7e7711cd5ac136bef3dd55",
+        "map": 3.145253459827369,
+        "position": 1.7981010791841165
+      },
+      {
+        "frame": 335,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "6fdc8b32df930fe94ddad7d852ea5f2971b381150ffb31fa3f15591d40b7ff8c",
+        "map": 3.4759168256208124,
+        "position": 1.8930355602253865
+      },
+      {
+        "frame": 340,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "374c13bb5963a34bbe1a0e34fb2293666b823326aa20ae39baa51e6c681187e5",
+        "map": 3.491935454069309,
+        "position": 2.000146078529686
+      },
+      {
+        "frame": 345,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "4678c468ba694972ef51528c6b5785a7f2120b8daf6a46fb50014b015a754837",
+        "map": 3.8501785218050326,
+        "position": 2.1211637890264528
+      },
+      {
+        "frame": 350,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "96d5039ac5175055478659ace3af794baeef32b4b3e2ccc811cfc372ad777b05",
+        "map": 4.042196363152379,
+        "position": 2.2544400795954314
+      },
+      {
+        "frame": 355,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "d5300652e0240145b7f54f2fd0c673ea3b60cf4dfafa9850baa87d185c96d470",
+        "map": 4.224427167121277,
+        "position": 2.398902612859012
+      },
+      {
+        "frame": 360,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "21a1dc39f948ece01cc163daae968eae372bc235854298d58d96ef199d173ad5",
+        "map": 4.422727697072359,
+        "position": 2.5539661771333684
+      },
+      {
+        "frame": 365,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "9e2998d9d491cbe65a9bbd2ae37a280d05eeb225382f1bae1443f9a72f36145b",
+        "map": 4.6097681407599955,
+        "position": 2.716764627595885
+      },
+      {
+        "frame": 370,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "1bbf7b78ef67590687c9d86b9c8041b433eb4c408db10c34db52882267d0383f",
+        "map": 5.024863464065102,
+        "position": 2.8873518189924465
+      },
+      {
+        "frame": 375,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "6a93546ea18fe75beef55f596c35461c2075cce3ea6dbcbe2c163c3a04fd2229",
+        "map": 5.235844198932955,
+        "position": 3.066123917061476
+      },
+      {
+        "frame": 380,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "ff8c2028f6d28be4c486eec33ba71835f9a321f3f4defb03a24bc0bbef53df9a",
+        "map": 5.433945795221568,
+        "position": 3.2517775809498093
+      },
+      {
+        "frame": 385,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "ea1aec45bc8d8ae73f98ab0669407bd5e58c78bee8a085f3506ae0975d5b7ca9",
+        "map": 5.639639669025642,
+        "position": 3.445987120208336
+      },
+      {
+        "frame": 390,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "11262a2eb0072b66e1a716c74581b8f633a2c3acd0b21be163f903927dcfbe24",
+        "map": 5.8274840163534485,
+        "position": 3.6485859551288784
+      },
+      {
+        "frame": 395,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "1cdd966b5f4c938ffeb94f6e44d175aac173ebe65f2a805703ffa09018f72c58",
+        "map": 6.03086737846439,
+        "position": 3.857367449720724
+      },
+      {
+        "frame": 400,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "7d9d1fcc74f16d69e69f64d2853ec374763b025f04835b1e5aa6b7bb86dac3f1",
+        "map": 6.227376702532563,
+        "position": 4.070961459931854
+      },
+      {
+        "frame": 405,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "82f2da359e0234e693403f61dfbe0bd6dcd859a44856d17a13e21f27baa48d3f",
+        "map": 6.644643065509759,
+        "position": 4.286420195922651
+      },
+      {
+        "frame": 410,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "99ab9f276fea6083b26a08f1601f16fe59530cdd65c3f7cb317d7e23d31b12d4",
+        "map": 6.643562127390973,
+        "position": 4.504278186529013
+      },
+      {
+        "frame": 415,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "3d060f2a0e117d56ae3455c831f892ac0ed2581734b57a5fba19b430b93f24c6",
+        "map": 7.066697287916794,
+        "position": 4.72405849978176
+      },
+      {
+        "frame": 420,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "b48572e1038b6cdbee66754b56d5ec2da0e72f3ddeb6178e6090f2770155956a",
+        "map": 7.06776737033761,
+        "position": 4.945378244337036
+      },
+      {
+        "frame": 425,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "b4cf989432f9a550cf22181c5e7d8de1d0943e31df870f92590e623d3d3b0c39",
+        "map": 7.504867708701399,
+        "position": 5.1661800393172035
+      },
+      {
+        "frame": 430,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "4edb68b9a189d67be6c35512d994a5a7d8c71b281dc0d4d349d0adfb54186816",
+        "map": 7.95819814868664,
+        "position": 5.389016829103126
+      },
+      {
+        "frame": 435,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "3aebca07fd994090e1fb7626fc5144d305f35293db8c61813351883c95be5b02",
+        "map": 7.9619808187397405,
+        "position": 5.614518576253498
+      },
+      {
+        "frame": 440,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "bb811287e43a2e991be6b4f2986c6929b23fc48cf47e1c9809e12aefd7afe991",
+        "map": 8.413117523600038,
+        "position": 5.843857941914355
+      },
+      {
+        "frame": 445,
+        "reason": "step",
+        "iterations": 10,
+        "initial": "a0cb20e9824a759a4bef118d7c587fb8480186ab1cf92b1dc4d7fc0b79e0d20a",
+        "map": 8.415799342965187,
+        "position": 6.076591497495165
+      },
+      {
+        "frame": 450,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "8342eb7de0ce33c386b684a674a4b0769d2343380dd202b391aea2b3fef3e488",
+        "map": 8.878982026891785,
+        "position": 6.3129528935045265
+      },
+      {
+        "frame": 455,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "16ccaefe553692c92cdc29aee8ebca3ace08683aac787a3045a361bed9052655",
+        "map": 9.112337987133094,
+        "position": 6.5521209244004
+      },
+      {
+        "frame": 460,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "9e6c7378c441d3705998d3f80893d0a4a726f247f1960d384c1f4c093d4759a6",
+        "map": 9.358608679063188,
+        "position": 6.795226909963306
+      },
+      {
+        "frame": 465,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "b1ed3a9f251a5d95127e677d432c060b40c759994019caac1f6a19002c4b8203",
+        "map": 9.583234858847652,
+        "position": 7.04145819968204
+      },
+      {
+        "frame": 470,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "ba3788c538e365b3bc5ec45b08c3d997475b329bfccdffb33b06de886b24d00d",
+        "map": 10.046928033134924,
+        "position": 7.289046871545692
+      },
+      {
+        "frame": 475,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "5c5971ac5275b3851b57d4c5599e8e9086c73584b58ef2e07ee48df933ce6f0d",
+        "map": 10.299700999370494,
+        "position": 7.53976065655463
+      },
+      {
+        "frame": 480,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "ef5087f5a00010e155847fbed5267c2beb9b27327783a48ab81d6ffc5ac95506",
+        "map": 10.530687070934494,
+        "position": 7.791926215215245
+      },
+      {
+        "frame": 485,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "8c53124a348abb43a8fabcba732132e1be6cdb84128f0af5f26262a3257c6f03",
+        "map": 10.979582668049582,
+        "position": 8.0476074923144
+      },
+      {
+        "frame": 490,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "d5a391dc73502b85f1fc8676c2dbd93ddc2df5a94cdd9ff08a49142a1db49473",
+        "map": 11.012123182774413,
+        "position": 8.305826075571682
+      },
+      {
+        "frame": 495,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "db9ab6108981ab798c98082fc413060eb21e6a0c0af72e674903ed81f46a84cd",
+        "map": 11.23162500857354,
+        "position": 8.566596240364046
+      },
+      {
+        "frame": 500,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "f238ca0a6d384d962e354b7c8e4dac11dd9cc9e32d66a960c50bd08e17ccb5d0",
+        "map": 11.661535328020648,
+        "position": 8.82980822745869
+      },
+      {
+        "frame": 505,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "6d50304fa3ec146ed11928a30d277291b3e6729e0b46378efb312b6c371c923b",
+        "map": 11.679788217045125,
+        "position": 9.095112175380969
+      },
+      {
+        "frame": 510,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "9da205b34fca9c16e57505aba923050c30ecfdf1053941d4959aed4796dc47f0",
+        "map": 11.898799498455835,
+        "position": 9.363399490670032
+      },
+      {
+        "frame": 515,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "940505ca8423f34362e95b41865adbf59f585251ae46b4a45bc5de97e72078b7",
+        "map": 11.916095120314786,
+        "position": 9.632521971744753
+      },
+      {
+        "frame": 520,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "06f6517c8d40d6c7533e590b3840327761de1c0b4475a83c7fdaa7507d2f9b91",
+        "map": 12.326176450937037,
+        "position": 9.902770149328182
+      },
+      {
+        "frame": 525,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "217782a2d981588749a520dcc654039541cc38a141b5672ffda1a0912db8cbf6",
+        "map": 12.329192516699141,
+        "position": 10.173623611062432
+      },
+      {
+        "frame": 530,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "eb63be75a08eee98f35d1559e10a42136a12c8ccf1a5d5f977176ca30fdf410e",
+        "map": 12.501323739119263,
+        "position": 10.444968763066232
+      },
+      {
+        "frame": 535,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "980af36770bfd291302a10819a9532ca6c401592ed38a656e3841509ec882265",
+        "map": 12.683154405758645,
+        "position": 10.714442041889406
+      },
+      {
+        "frame": 540,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "70966dd4d68e5cf4df9cd2dfda00aa86596d494533346fdbec917d986e5ae528",
+        "map": 12.682485947503048,
+        "position": 10.981905961510002
+      },
+      {
+        "frame": 545,
+        "reason": "step",
+        "iterations": 13,
+        "initial": "9bf5f3a7f7ddc432ad7f4f9503879cb4412bd08425baea989914b580f52dc1ec",
+        "map": 12.874834941647553,
+        "position": 11.243354830443375
+      },
+      {
+        "frame": 550,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "3c20b14a63d9a6ca76ef4b0967e8494c44f1116d5ec5725b84947b6d09601354",
+        "map": 12.996768640254473,
+        "position": 11.500326375454966
+      },
+      {
+        "frame": 555,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "c0a4ed90254408099858701854c092b77b218b3231681bcdbd6186fd4e9d063a",
+        "map": 13.136626500323668,
+        "position": 11.750001740789575
+      },
+      {
+        "frame": 560,
+        "reason": "step",
+        "iterations": 13,
+        "initial": "3aee5a7aade4a1c7605342b590fa1f2314e11d0f7429b74dcfa063de4a6d60a3",
+        "map": 13.122222666655503,
+        "position": 11.991004427868434
+      },
+      {
+        "frame": 565,
+        "reason": "step",
+        "iterations": 15,
+        "initial": "c310f93627a40c2c268f37b303d954f8c50000ff8d340f74c3807a9920d5acf5",
+        "map": 13.347131174400657,
+        "position": 12.22258874436144
+      },
+      {
+        "frame": 570,
+        "reason": "step",
+        "iterations": 13,
+        "initial": "0a041a1432a04d498812a10dc507e4496886ac2a687876fa29bafe5a7689644e",
+        "map": 2.309638360142163,
+        "position": 2.372442220836285
+      },
+      {
+        "frame": 575,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "24c3734fd10845ba325cbb1a8f8803daf97e45c2b841cfc826041009ffd5cc3c",
+        "map": 2.2612488134567608,
+        "position": 2.353443985762546
+      },
+      {
+        "frame": 580,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "57b59576678509c808341a22f001c911a7f90272dec53fe693d39c6ba704f9a6",
+        "map": 2.679799374201848,
+        "position": 2.739897126224846
+      },
+      {
+        "frame": 585,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "5a18d6b302b89aa8ea99ff93b283ef20704029cb561952cf4733ab68abc2d9d4",
+        "map": 3.1356591238848663,
+        "position": 3.174735122361296
+      },
+      {
+        "frame": 590,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "351716430c8b15550edd6f944212703b87c59749eeb01cde89d9006852219412",
+        "map": 3.4051087902130472,
+        "position": 3.425764287236449
+      },
+      {
+        "frame": 595,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "9f2818a5015a4e84be2d793e7c95f03b76ee8b7c96e143391eed66c5adce98fd",
+        "map": 3.462160957857267,
+        "position": 3.466771834011974
+      },
+      {
+        "frame": 600,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "1533b8cc58c495fbcb992c4077d4e09733e8905318d3397cec03bd878f265b70",
+        "map": 3.412487205263476,
+        "position": 3.4026010318530107
+      },
+      {
+        "frame": 605,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "7017644faeefc554ce5521b5dc2318ed8d1b0e942b10a5fad35192250a2f4b7c",
+        "map": 3.342047785911094,
+        "position": 3.3187371122322857
+      },
+      {
+        "frame": 610,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "be0891b57ec3b7261427dde670511777ea5fe20dfd3a5cf3ecb65222574397eb",
+        "map": 3.262824075406315,
+        "position": 3.226092167723164
+      },
+      {
+        "frame": 615,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "a77a0233632f35d0773a8f3d1b149c8720a15d71850750d8125bf9bb00a84223",
+        "map": 3.1549962129847042,
+        "position": 3.1075882094395073
+      },
+      {
+        "frame": 616,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "afcb1711fb8b97ea2b4ae34ce61e606f6039f425daa842fd5bf224f3c6150a57",
+        "map": 3.1581542877752327,
+        "position": 3.107979278720186
+      }
+    ]
+  },
+  "M2": {
+    "source": "20261217-trust-formal/V5/T3-Autocross-Holdout-2027__isolated__18011/M2-GN-fixed.json.gz",
+    "sha256": "1101f43b4e140429dc1449139defd68cc045a73c13957db32c318dbc8f60ce77",
+    "graph": [
+      "T3-Autocross-Holdout-2027",
+      "isolated",
+      18011
+    ],
+    "hash": "6f8203f0dc2c2b365ae2f92f51d78c13ffca8a4a7cb1242f87197db5ae9e529c",
+    "rows": [
+      {
+        "frame": 0,
+        "reason": "timeline",
+        "iterations": null,
+        "initial": null,
+        "map": null,
+        "position": null
+      },
+      {
+        "frame": 5,
+        "reason": "step",
+        "iterations": 42,
+        "initial": "8f82d164045a85ad611c5bd6eab45a7d0fc42fad3410efcefdd1f3c3af86d964",
+        "map": 0.10105465035316342,
+        "position": 0.008781209087534875
+      },
+      {
+        "frame": 10,
+        "reason": "step",
+        "iterations": 15,
+        "initial": "6a910e7204f71e1f446397e032cd4132cbaba5a657f030337896e501dae4e927",
+        "map": 0.8307028736479083,
+        "position": 0.01650647013062879
+      },
+      {
+        "frame": 15,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "60a0753e7f927fac6213636a603a2272ccc19932c655915768b57e5f6c16b644",
+        "map": 0.06561487544963941,
+        "position": 0.018773594972732056
+      },
+      {
+        "frame": 20,
+        "reason": "step",
+        "iterations": 11,
+        "initial": "8e5a9c467f92628a5cd71750ace6ff4d52f4cff9596a675b01110c5e2cf55990",
+        "map": 0.08877844019020877,
+        "position": 0.016819197216453863
+      },
+      {
+        "frame": 25,
+        "reason": "step",
+        "iterations": 12,
+        "initial": "c8e0b92698cde80454e1bc82eb01d3968d16a7b187132457d02d1d75350b41f7",
+        "map": 0.04971115487668777,
+        "position": 0.015542753377187255
+      },
+      {
+        "frame": 30,
+        "reason": "step",
+        "iterations": 18,
+        "initial": "213c68d0fe2ac32f0df64045928906a22c763e5d4e742bd4b29013aa54d5677c",
+        "map": 0.1491773268436241,
+        "position": 0.017960749993313534
+      },
+      {
+        "frame": 35,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "2b1463723180aac7e054eed9a580936603b56c2b58b269f680807e3cc8ad8504",
+        "map": 0.12373150029411056,
+        "position": 0.022794628728125665
+      },
+      {
+        "frame": 40,
+        "reason": "step",
+        "iterations": 13,
+        "initial": "2f564cc9dcd82ee805bcb632ffbb50b59909eec096bb4f93cc2077bbdc8c97f5",
+        "map": 0.07951362073983222,
+        "position": 0.02468896501031994
+      },
+      {
+        "frame": 45,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "9d888d5dc6ac506df0d186c67f0b1adb9076ab2accf6eed390b91162129f40d1",
+        "map": 0.10361486340635513,
+        "position": 0.0265749840554525
+      },
+      {
+        "frame": 50,
+        "reason": "step",
+        "iterations": 15,
+        "initial": "a28798cf699b529d1de1dc9ae851877e88bcdb948aee7581c3e6a9f1e486248a",
+        "map": 0.05755519033819135,
+        "position": 0.02929338585417697
+      },
+      {
+        "frame": 55,
+        "reason": "step",
+        "iterations": 40,
+        "initial": "bcddaa726b95423f9974e33cdd805e4cb3e744783558d9a37a3798cc2273f279",
+        "map": 0.1016089187583462,
+        "position": 0.02988344223801634
+      },
+      {
+        "frame": 60,
+        "reason": "step",
+        "iterations": 22,
+        "initial": "a58a13a9756ce9b60dd53e0995de377b6ce1ad0e6b430792fbeaac76b8c8b8a2",
+        "map": 0.6236492472948343,
+        "position": 0.03110099184300425
+      },
+      {
+        "frame": 65,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "3459c886067fcd1b097e3cfe9af2cbc5e3fb5689b618a779db6661dc67288d40",
+        "map": 0.06379356422631553,
+        "position": 0.03500933110990094
+      },
+      {
+        "frame": 70,
+        "reason": "step",
+        "iterations": 15,
+        "initial": "ff08163288e6b5a2599061f5cca63adecae0f48947c44cdf63aa7c6dc4f91eda",
+        "map": 0.06473901463000487,
+        "position": 0.03782110044112623
+      },
+      {
+        "frame": 75,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "81855d4b63dce0f9209fde75b8e4ee56882d11854da1b52b4f6162b23e4add10",
+        "map": 0.06703828927154322,
+        "position": 0.04146731829807602
+      },
+      {
+        "frame": 80,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "a2bb3663be0e2fdbea3ce44c9b230fdbe1492bd0f180b8987afa9e5c347c96f7",
+        "map": 0.08455832818112477,
+        "position": 0.04441588910251065
+      },
+      {
+        "frame": 85,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "c7f861df095153603b972c918cb792deb8442059585c4f4ce5950afe5e20fe6a",
+        "map": 0.07955088670474354,
+        "position": 0.04749789928626876
+      },
+      {
+        "frame": 90,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "8f2ca0f89295bc5fcaada839607b67785f7894cbfd521609d01bd4fb1dc2b210",
+        "map": 0.0849460781731096,
+        "position": 0.05127345264233966
+      },
+      {
+        "frame": 95,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "ab5c7dd9cbb1d3a006cd55b31f4cf8691b1ae1deeba971699b4de992b8b847a2",
+        "map": 0.07991310927577219,
+        "position": 0.054655180503269875
+      },
+      {
+        "frame": 100,
+        "reason": "step",
+        "iterations": 15,
+        "initial": "37caf8b3f994af33236ad00f9d66bac3745ad1c7a814c52c9f2292eeabfe5e82",
+        "map": 0.10295989185075075,
+        "position": 0.05709431954938998
+      },
+      {
+        "frame": 105,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "b6b6739840a7f3f0ad88f8697005a68663522f7b7fb5b3707eb38fcb433a8602",
+        "map": 0.11153249383269358,
+        "position": 0.06045923501789676
+      },
+      {
+        "frame": 110,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "2d7d8b55202cc34c6ba5a7db05e4af7839b14b0dd59c43a2369b3b1e234f713a",
+        "map": 0.09394513414659567,
+        "position": 0.0644294409495434
+      },
+      {
+        "frame": 115,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "22f33cc47ad8bd88fcaad6827602988a98982384febeff7755229a4e3ae39356",
+        "map": 0.08730550271235869,
+        "position": 0.06669307910395542
+      },
+      {
+        "frame": 120,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "c28eef682abb69825931a652b60209c5f98203a20ae9292a5910532da46c4d42",
+        "map": 0.09042677911948582,
+        "position": 0.06883921044925093
+      },
+      {
+        "frame": 125,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "d350cbcbe1bc528dc2ba0e32f6e60b23d83ef02afb440d487fa181fb8218a7eb",
+        "map": 0.0944072517317358,
+        "position": 0.07300510103353026
+      },
+      {
+        "frame": 130,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "f3398a62004418c6791e15f512dc1aa60387f886897bf04189a805e70c250a3b",
+        "map": 0.09600585681888192,
+        "position": 0.07522100129211527
+      },
+      {
+        "frame": 135,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "cfee8b44b0534b171b6a6621f5c8d0df15a30c2c063e830e72608d795c5eb359",
+        "map": 0.11801728053372132,
+        "position": 0.07772175537778207
+      },
+      {
+        "frame": 140,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "4ea3c7fba3b53d516430db154a72046271d51ef742162cdc48a2323270f51755",
+        "map": 0.102753317261503,
+        "position": 0.08029962139828029
+      },
+      {
+        "frame": 145,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "a08678c13fab69937959d503da95fb2e5a918bf99a0b05f7d3793bd143212c8f",
+        "map": 0.10310830950471807,
+        "position": 0.08238509511743523
+      },
+      {
+        "frame": 150,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "8b182231369510c4fb7daafe5fb07403a7de0c1564a7530e1c57621894cbb6d4",
+        "map": 0.11069363223250646,
+        "position": 0.08421601828039903
+      },
+      {
+        "frame": 155,
+        "reason": "step",
+        "iterations": 14,
+        "initial": "b806789d95aba217c1111ae312d47a6d4660c0c71635d94736e2cf676baa806c",
+        "map": 0.11226315109857182,
+        "position": 0.08617245185298311
+      },
+      {
+        "frame": 160,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "128eacadec2a8e3702033947d6171b94d4c6280d781d2a846fd872ec6677e94b",
+        "map": 0.5442480307460563,
+        "position": 0.08818711073699029
+      },
+      {
+        "frame": 165,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "e21048e467ad2726db3bbcef8623236e143a41bd9b5afd5d5dfa678381e1d8f7",
+        "map": 0.11500371616925611,
+        "position": 0.09004241976721616
+      },
+      {
+        "frame": 170,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "58189f697126bb5500522397da239e3766d610bdc5efc0a847c8217bf24b2dfe",
+        "map": 0.11118545833822935,
+        "position": 0.09286960520620642
+      },
+      {
+        "frame": 175,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "ac592223906276233dece7897ad81d79b1fe1dbe5968da8d87614bf5e9defe7d",
+        "map": 0.11740961594359982,
+        "position": 0.09552258751331905
+      },
+      {
+        "frame": 180,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "42f1c2df0012e471a9535919fec10bd2eac00756b955ced21768b1824ec2cab5",
+        "map": 0.12589429749671446,
+        "position": 0.09787170759892687
+      },
+      {
+        "frame": 185,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "52c89712958a577538bee1f781af2a5415e54fb17105b3f8dca0c604a605a558",
+        "map": 0.11741854605078991,
+        "position": 0.10001859830113856
+      },
+      {
+        "frame": 190,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "371a61acb91b178765cf7a5335dfb853eb05207f48b24caa72fab5eb7546743a",
+        "map": 0.11523595348509116,
+        "position": 0.102282710798837
+      },
+      {
+        "frame": 195,
+        "reason": "step",
+        "iterations": 19,
+        "initial": "7facacf462f80ec755055ef03bbaeba350399b2dc5b66b1a4fc05bd83f654507",
+        "map": 0.11817384933025045,
+        "position": 0.1050097648061212
+      },
+      {
+        "frame": 200,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "29f88c81f45d995abb2459c762e72f0f178ff41f9c814e9481ec3ef69e432337",
+        "map": 0.11366447214489026,
+        "position": 0.10676348760306331
+      },
+      {
+        "frame": 205,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "64b28ac831366533998eca4ba0303d6d6340ab00618358dd1fe70fa3fc85ea2d",
+        "map": 0.11408789287755797,
+        "position": 0.10869670427234014
+      },
+      {
+        "frame": 210,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "623a15be5ff38acdfddd58a123147391af2f88fc4ae0e0ad192c660010805c24",
+        "map": 0.11307618943933961,
+        "position": 0.11057607844087794
+      },
+      {
+        "frame": 215,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "ffcd4485ed1a2dc1b480f3f938182e496d2eaff68c84ae3e54b885154ec7c542",
+        "map": 0.11224772071627255,
+        "position": 0.11235499036032075
+      },
+      {
+        "frame": 220,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "a49b62f2a834481e3a8b60c250750b4598baeb91c1197db4a10a6f8fa1cbd6aa",
+        "map": 0.11309217809667926,
+        "position": 0.11336593224336482
+      },
+      {
+        "frame": 225,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "1cec5494cde59db5a14a9c29d802d52446a1f75c9a1b4ede6e87fa73dd88c21a",
+        "map": 0.11524642302475209,
+        "position": 0.11460541854260176
+      },
+      {
+        "frame": 230,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "244f70bdde1d6bad7559e719448d0dcc90470e05b98d3d86e2a07565574c21c4",
+        "map": 0.11198577462236392,
+        "position": 0.11551415289389126
+      },
+      {
+        "frame": 235,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "6fb9cf8f3a0a5d5e4a6133b49a99c6f70dd644b91454d55372c56447a1bf7c96",
+        "map": 0.11149113215099882,
+        "position": 0.11632859467269475
+      },
+      {
+        "frame": 240,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "ddec273cc762635942387085404f506520bd7c341a9a432a75f545ba969e746d",
+        "map": 0.11165143425034176,
+        "position": 0.11730720188153329
+      },
+      {
+        "frame": 245,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "c6d34d3f98b3afc338a5a9c91943dbe6315a0a036425ae23317c354fb39b5461",
+        "map": 0.11212762179853335,
+        "position": 0.11781004863219917
+      },
+      {
+        "frame": 250,
+        "reason": "step",
+        "iterations": 19,
+        "initial": "dd5f3f9ff2c5984a0d564d40091d52e9f41f902d899df4009a3feef1e85447b2",
+        "map": 0.11150819439812665,
+        "position": 0.11810988189780583
+      },
+      {
+        "frame": 255,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "d9f24871a878cf1070c191b6e6bb94cc661d69b64f5253d560fe07eec63f2af7",
+        "map": 0.11209324209568067,
+        "position": 0.11844182266738985
+      },
+      {
+        "frame": 260,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "cd252eff64f04fe7436d684db88d65f4d2d93e110aa5ad64c7a59db514e1348a",
+        "map": 0.11217188961102141,
+        "position": 0.1182745552823558
+      },
+      {
+        "frame": 265,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "b40727ce815e887e004ccc1fc2326c5d81973900e5ea61d619412ab8edd8a221",
+        "map": 0.11480078568608572,
+        "position": 0.11794327752182761
+      },
+      {
+        "frame": 270,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "a23d25ecd4db79a3aab4fe7969388438a707c9b0cd64162b5dba78e157df98e0",
+        "map": 0.1161929049311349,
+        "position": 0.11758858518096282
+      },
+      {
+        "frame": 275,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "5924ae8ee58e2d479ce5a04da8018a9b71a061209358e6fabf23be22dfb61663",
+        "map": 0.12388891169725483,
+        "position": 0.1173254369509639
+      },
+      {
+        "frame": 280,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "d5cb468abb23b8884b822fb1dd6af78743e08b6394eee25532ea5703e9b26ddc",
+        "map": 0.12282773797475838,
+        "position": 0.11715490561900867
+      },
+      {
+        "frame": 285,
+        "reason": "step",
+        "iterations": 39,
+        "initial": "b44aa968981961bf29c380c5cde538e4dc4ffcfd9b612c6a1b911951b9cfc671",
+        "map": 0.1324406888698643,
+        "position": 0.1170511057229764
+      },
+      {
+        "frame": 290,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "9f53a0caeeff63bddf59fc86faceb8cec7435e00d6e98e7c24b0d46a9bb6887e",
+        "map": 0.13831130894805474,
+        "position": 0.11703565001656717
+      },
+      {
+        "frame": 295,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "1383a1bbbe69f04bb345afb40cb90dfb0aa8a8bb6c9ee9cc722d4a2f1e397271",
+        "map": 0.1355117961651283,
+        "position": 0.11721446550883029
+      },
+      {
+        "frame": 300,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "ad379949c35c1b13b57adcb0f8f897ed6c4c3e268df1fd7b223844cfe02436c6",
+        "map": 0.14644193485891727,
+        "position": 0.11798695204651574
+      },
+      {
+        "frame": 305,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "8e8563b1aa75320acc7c6ce6ab5557f929768180b99c8ce0708ca5f725a50eda",
+        "map": 0.13981505263089086,
+        "position": 0.1186715409497549
+      },
+      {
+        "frame": 310,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "7d8a435e6a0323b3e5075e80f18fd476d4d46d1d6d86679b07ad4997b663dc11",
+        "map": 0.1498086022653037,
+        "position": 0.11989282468381636
+      },
+      {
+        "frame": 315,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "8a535abb0e6a533a9c2047537a176c5e054484c61e09f54f15de637ff69fe37d",
+        "map": 0.1515652848745192,
+        "position": 0.12102226902233942
+      },
+      {
+        "frame": 320,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "5000090d6346f2975b338e64db7c4488f95057f202604c645d174537eb9fe9e8",
+        "map": 0.16055071003124613,
+        "position": 0.12262584060371134
+      },
+      {
+        "frame": 325,
+        "reason": "step",
+        "iterations": 22,
+        "initial": "32404bca522b8fcdb083a77b7d5a33c10dde092c5a8d22523d6b6a7b125c4ff9",
+        "map": 0.160707168844207,
+        "position": 0.12442657957835404
+      },
+      {
+        "frame": 330,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "a2b1440fc2ba4b3ef0220df9e659b0257e6323dfba7e7711cd5ac136bef3dd55",
+        "map": 0.16587910467007252,
+        "position": 0.1267674459323704
+      },
+      {
+        "frame": 335,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "6fdc8b32df930fe94ddad7d852ea5f2971b381150ffb31fa3f15591d40b7ff8c",
+        "map": 0.1768065865889412,
+        "position": 0.12975258637407674
+      },
+      {
+        "frame": 340,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "374c13bb5963a34bbe1a0e34fb2293666b823326aa20ae39baa51e6c681187e5",
+        "map": 0.1769264665969365,
+        "position": 0.13268056853391677
+      },
+      {
+        "frame": 345,
+        "reason": "step",
+        "iterations": 25,
+        "initial": "4678c468ba694972ef51528c6b5785a7f2120b8daf6a46fb50014b015a754837",
+        "map": 0.18968574672585287,
+        "position": 0.13622260305774303
+      },
+      {
+        "frame": 350,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "96d5039ac5175055478659ace3af794baeef32b4b3e2ccc811cfc372ad777b05",
+        "map": 0.19079021841870805,
+        "position": 0.1398243090138849
+      },
+      {
+        "frame": 355,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "d5300652e0240145b7f54f2fd0c673ea3b60cf4dfafa9850baa87d185c96d470",
+        "map": 0.1981169810174147,
+        "position": 0.14354006988916812
+      },
+      {
+        "frame": 360,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "21a1dc39f948ece01cc163daae968eae372bc235854298d58d96ef199d173ad5",
+        "map": 0.20314571697956682,
+        "position": 0.14811112257211184
+      },
+      {
+        "frame": 365,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "9e2998d9d491cbe65a9bbd2ae37a280d05eeb225382f1bae1443f9a72f36145b",
+        "map": 0.20818106570934675,
+        "position": 0.15278467063052428
+      },
+      {
+        "frame": 370,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "1bbf7b78ef67590687c9d86b9c8041b433eb4c408db10c34db52882267d0383f",
+        "map": 0.22363429313494318,
+        "position": 0.15745584466670515
+      },
+      {
+        "frame": 375,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "6a93546ea18fe75beef55f596c35461c2075cce3ea6dbcbe2c163c3a04fd2229",
+        "map": 0.2320747884645164,
+        "position": 0.16263416507424222
+      },
+      {
+        "frame": 380,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "ff8c2028f6d28be4c486eec33ba71835f9a321f3f4defb03a24bc0bbef53df9a",
+        "map": 0.23427669492584682,
+        "position": 0.167818938673416
+      },
+      {
+        "frame": 385,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "ea1aec45bc8d8ae73f98ab0669407bd5e58c78bee8a085f3506ae0975d5b7ca9",
+        "map": 0.24058781580970467,
+        "position": 0.17360848851708816
+      },
+      {
+        "frame": 390,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "11262a2eb0072b66e1a716c74581b8f633a2c3acd0b21be163f903927dcfbe24",
+        "map": 0.24182091032646916,
+        "position": 0.1797522255334035
+      },
+      {
+        "frame": 395,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "1cdd966b5f4c938ffeb94f6e44d175aac173ebe65f2a805703ffa09018f72c58",
+        "map": 0.2478900287714226,
+        "position": 0.1861226985869773
+      },
+      {
+        "frame": 400,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "7d9d1fcc74f16d69e69f64d2853ec374763b025f04835b1e5aa6b7bb86dac3f1",
+        "map": 0.2522943522002722,
+        "position": 0.1925931637658297
+      },
+      {
+        "frame": 405,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "82f2da359e0234e693403f61dfbe0bd6dcd859a44856d17a13e21f27baa48d3f",
+        "map": 0.26851390652736645,
+        "position": 0.19896099306313705
+      },
+      {
+        "frame": 410,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "99ab9f276fea6083b26a08f1601f16fe59530cdd65c3f7cb317d7e23d31b12d4",
+        "map": 0.26617971320367617,
+        "position": 0.2053044782966514
+      },
+      {
+        "frame": 415,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "3d060f2a0e117d56ae3455c831f892ac0ed2581734b57a5fba19b430b93f24c6",
+        "map": 0.2769372435545987,
+        "position": 0.21191551266492933
+      },
+      {
+        "frame": 420,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "b48572e1038b6cdbee66754b56d5ec2da0e72f3ddeb6178e6090f2770155956a",
+        "map": 0.2761365178184539,
+        "position": 0.21817578380581296
+      },
+      {
+        "frame": 425,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "b4cf989432f9a550cf22181c5e7d8de1d0943e31df870f92590e623d3d3b0c39",
+        "map": 0.2882716340159047,
+        "position": 0.22417754814600507
+      },
+      {
+        "frame": 430,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "4edb68b9a189d67be6c35512d994a5a7d8c71b281dc0d4d349d0adfb54186816",
+        "map": 0.30722493527725797,
+        "position": 0.22999037985605217
+      },
+      {
+        "frame": 435,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "3aebca07fd994090e1fb7626fc5144d305f35293db8c61813351883c95be5b02",
+        "map": 0.30340575277124093,
+        "position": 0.23605540344536796
+      },
+      {
+        "frame": 440,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "bb811287e43a2e991be6b4f2986c6929b23fc48cf47e1c9809e12aefd7afe991",
+        "map": 0.3153824765269789,
+        "position": 0.2422168453016562
+      },
+      {
+        "frame": 445,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "a0cb20e9824a759a4bef118d7c587fb8480186ab1cf92b1dc4d7fc0b79e0d20a",
+        "map": 0.3154497407378397,
+        "position": 0.2483931760723366
+      },
+      {
+        "frame": 450,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "8342eb7de0ce33c386b684a674a4b0769d2343380dd202b391aea2b3fef3e488",
+        "map": 0.3299766560721387,
+        "position": 0.2551469391082211
+      },
+      {
+        "frame": 455,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "16ccaefe553692c92cdc29aee8ebca3ace08683aac787a3045a361bed9052655",
+        "map": 0.3391240881204213,
+        "position": 0.2619529196775034
+      },
+      {
+        "frame": 460,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "9e6c7378c441d3705998d3f80893d0a4a726f247f1960d384c1f4c093d4759a6",
+        "map": 0.34389523191602694,
+        "position": 0.2688606332786562
+      },
+      {
+        "frame": 465,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "b1ed3a9f251a5d95127e677d432c060b40c759994019caac1f6a19002c4b8203",
+        "map": 0.35192545290520344,
+        "position": 0.276068308583066
+      },
+      {
+        "frame": 470,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "ba3788c538e365b3bc5ec45b08c3d997475b329bfccdffb33b06de886b24d00d",
+        "map": 0.3645159463741432,
+        "position": 0.28318239118991345
+      },
+      {
+        "frame": 475,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "5c5971ac5275b3851b57d4c5599e8e9086c73584b58ef2e07ee48df933ce6f0d",
+        "map": 0.37296179457961387,
+        "position": 0.29043899428973474
+      },
+      {
+        "frame": 480,
+        "reason": "step",
+        "iterations": 18,
+        "initial": "ef5087f5a00010e155847fbed5267c2beb9b27327783a48ab81d6ffc5ac95506",
+        "map": 0.3791436348167806,
+        "position": 0.2978770264416679
+      },
+      {
+        "frame": 485,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "8c53124a348abb43a8fabcba732132e1be6cdb84128f0af5f26262a3257c6f03",
+        "map": 0.39304423783337233,
+        "position": 0.30552067827367113
+      },
+      {
+        "frame": 490,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "d5a391dc73502b85f1fc8676c2dbd93ddc2df5a94cdd9ff08a49142a1db49473",
+        "map": 0.39566262621366577,
+        "position": 0.3133303695044277
+      },
+      {
+        "frame": 495,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "db9ab6108981ab798c98082fc413060eb21e6a0c0af72e674903ed81f46a84cd",
+        "map": 0.4012149988640984,
+        "position": 0.32107177951248084
+      },
+      {
+        "frame": 500,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "f238ca0a6d384d962e354b7c8e4dac11dd9cc9e32d66a960c50bd08e17ccb5d0",
+        "map": 0.41299232944701997,
+        "position": 0.32886325157803525
+      },
+      {
+        "frame": 505,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "6d50304fa3ec146ed11928a30d277291b3e6729e0b46378efb312b6c371c923b",
+        "map": 0.41417397226215197,
+        "position": 0.33685737952695266
+      },
+      {
+        "frame": 510,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "9da205b34fca9c16e57505aba923050c30ecfdf1053941d4959aed4796dc47f0",
+        "map": 0.4194507225537349,
+        "position": 0.34485458872443064
+      },
+      {
+        "frame": 515,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "940505ca8423f34362e95b41865adbf59f585251ae46b4a45bc5de97e72078b7",
+        "map": 0.420202292096807,
+        "position": 0.3526510316289303
+      },
+      {
+        "frame": 520,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "06f6517c8d40d6c7533e590b3840327761de1c0b4475a83c7fdaa7507d2f9b91",
+        "map": 0.43289819936036356,
+        "position": 0.3606484270310137
+      },
+      {
+        "frame": 525,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "217782a2d981588749a520dcc654039541cc38a141b5672ffda1a0912db8cbf6",
+        "map": 0.43302581444461896,
+        "position": 0.3685771479799634
+      },
+      {
+        "frame": 530,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "eb63be75a08eee98f35d1559e10a42136a12c8ccf1a5d5f977176ca30fdf410e",
+        "map": 0.43711759596752575,
+        "position": 0.3767113364437366
+      },
+      {
+        "frame": 535,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "980af36770bfd291302a10819a9532ca6c401592ed38a656e3841509ec882265",
+        "map": 0.4460537918058835,
+        "position": 0.3847730173454746
+      },
+      {
+        "frame": 540,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "70966dd4d68e5cf4df9cd2dfda00aa86596d494533346fdbec917d986e5ae528",
+        "map": 0.44503515606313687,
+        "position": 0.3928548120687416
+      },
+      {
+        "frame": 545,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "9bf5f3a7f7ddc432ad7f4f9503879cb4412bd08425baea989914b580f52dc1ec",
+        "map": 0.610495450621146,
+        "position": 0.40070519985085484
+      },
+      {
+        "frame": 550,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "3c20b14a63d9a6ca76ef4b0967e8494c44f1116d5ec5725b84947b6d09601354",
+        "map": 0.4555081165453624,
+        "position": 0.4086007275153289
+      },
+      {
+        "frame": 555,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "c0a4ed90254408099858701854c092b77b218b3231681bcdbd6186fd4e9d063a",
+        "map": 0.5946510607917733,
+        "position": 0.4164217663912583
+      },
+      {
+        "frame": 560,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "3aee5a7aade4a1c7605342b590fa1f2314e11d0f7429b74dcfa063de4a6d60a3",
+        "map": 0.46033185886407185,
+        "position": 0.4236124296110523
+      },
+      {
+        "frame": 565,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "c310f93627a40c2c268f37b303d954f8c50000ff8d340f74c3807a9920d5acf5",
+        "map": 0.46623127872726355,
+        "position": 0.43067206461385515
+      },
+      {
+        "frame": 570,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "0a041a1432a04d498812a10dc507e4496886ac2a687876fa29bafe5a7689644e",
+        "map": 0.10793840379252495,
+        "position": 0.1113437357141805
+      },
+      {
+        "frame": 575,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "24c3734fd10845ba325cbb1a8f8803daf97e45c2b841cfc826041009ffd5cc3c",
+        "map": 0.09337912849788774,
+        "position": 0.09653246524409012
+      },
+      {
+        "frame": 580,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "57b59576678509c808341a22f001c911a7f90272dec53fe693d39c6ba704f9a6",
+        "map": 0.07240797144702404,
+        "position": 0.07629724001215203
+      },
+      {
+        "frame": 585,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "5a18d6b302b89aa8ea99ff93b283ef20704029cb561952cf4733ab68abc2d9d4",
+        "map": 0.07117475717654156,
+        "position": 0.07491351971168049
+      },
+      {
+        "frame": 590,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "351716430c8b15550edd6f944212703b87c59749eeb01cde89d9006852219412",
+        "map": 0.08817469648113115,
+        "position": 0.09126138408131801
+      },
+      {
+        "frame": 595,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "9f2818a5015a4e84be2d793e7c95f03b76ee8b7c96e143391eed66c5adce98fd",
+        "map": 0.09538012841315392,
+        "position": 0.09793301703606504
+      },
+      {
+        "frame": 600,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "1533b8cc58c495fbcb992c4077d4e09733e8905318d3397cec03bd878f265b70",
+        "map": 0.0862800534365177,
+        "position": 0.08872307884124113
+      },
+      {
+        "frame": 605,
+        "reason": "step",
+        "iterations": 17,
+        "initial": "7017644faeefc554ce5521b5dc2318ed8d1b0e942b10a5fad35192250a2f4b7c",
+        "map": 0.07369994198152624,
+        "position": 0.07633312502722261
+      },
+      {
+        "frame": 610,
+        "reason": "step",
+        "iterations": 18,
+        "initial": "be0891b57ec3b7261427dde670511777ea5fe20dfd3a5cf3ecb65222574397eb",
+        "map": 0.06231869265828482,
+        "position": 0.0653065233954244
+      },
+      {
+        "frame": 615,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "a77a0233632f35d0773a8f3d1b149c8720a15d71850750d8125bf9bb00a84223",
+        "map": 0.08223832046872141,
+        "position": 0.08396514984994993
+      },
+      {
+        "frame": 616,
+        "reason": "step",
+        "iterations": 16,
+        "initial": "afcb1711fb8b97ea2b4ae34ce61e606f6039f425daa842fd5bf224f3c6150a57",
+        "map": 0.09012904469238023,
+        "position": 0.09135357237037549
+      }
+    ]
+  },
+  "M5-CAL": {
+    "source": "20261218-trust-cal-full/V5/T3-Autocross-Holdout-2027__isolated__18011/CAL-GN.json.gz",
+    "sha256": "ef1e8d8f21d431b643807955f5c87780b0f56a4265af6b5d2cc8f66ebeb3b57f",
+    "graph": [
+      "T3-Autocross-Holdout-2027",
+      "isolated",
+      18011
+    ],
+    "hash": "6f8203f0dc2c2b365ae2f92f51d78c13ffca8a4a7cb1242f87197db5ae9e529c",
+    "rows": [
+      {
+        "frame": 0,
+        "reason": "timeline",
+        "iterations": null,
+        "initial": null,
+        "map": null,
+        "position": null
+      },
+      {
+        "frame": 5,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "8f82d164045a85ad611c5bd6eab45a7d0fc42fad3410efcefdd1f3c3af86d964",
+        "map": 0.04825955484324605,
+        "position": 0.007971472553448544
+      },
+      {
+        "frame": 10,
+        "reason": "step",
+        "iterations": 18,
+        "initial": "6a910e7204f71e1f446397e032cd4132cbaba5a657f030337896e501dae4e927",
+        "map": 0.8770964565201069,
+        "position": 0.013846014822660607
+      },
+      {
+        "frame": 15,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "60a0753e7f927fac6213636a603a2272ccc19932c655915768b57e5f6c16b644",
+        "map": 0.04676791335233692,
+        "position": 0.015598239629322259
+      },
+      {
+        "frame": 20,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "8e5a9c467f92628a5cd71750ace6ff4d52f4cff9596a675b01110c5e2cf55990",
+        "map": 0.07192790335818117,
+        "position": 0.014569754713787506
+      },
+      {
+        "frame": 25,
+        "reason": "step",
+        "iterations": 31,
+        "initial": "c8e0b92698cde80454e1bc82eb01d3968d16a7b187132457d02d1d75350b41f7",
+        "map": 0.036058043212920776,
+        "position": 0.013310589644391614
+      },
+      {
+        "frame": 30,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "213c68d0fe2ac32f0df64045928906a22c763e5d4e742bd4b29013aa54d5677c",
+        "map": 0.09687683373295068,
+        "position": 0.013592707049428858
+      },
+      {
+        "frame": 35,
+        "reason": "step",
+        "iterations": 24,
+        "initial": "2b1463723180aac7e054eed9a580936603b56c2b58b269f680807e3cc8ad8504",
+        "map": 0.09845617759294578,
+        "position": 0.01696009244737437
+      },
+      {
+        "frame": 40,
+        "reason": "step",
+        "iterations": 25,
+        "initial": "2f564cc9dcd82ee805bcb632ffbb50b59909eec096bb4f93cc2077bbdc8c97f5",
+        "map": 0.05860647457303677,
+        "position": 0.017723680508406406
+      },
+      {
+        "frame": 45,
+        "reason": "step",
+        "iterations": 43,
+        "initial": "9d888d5dc6ac506df0d186c67f0b1adb9076ab2accf6eed390b91162129f40d1",
+        "map": 0.11014636018874654,
+        "position": 0.018783632763755397
+      },
+      {
+        "frame": 50,
+        "reason": "step",
+        "iterations": 36,
+        "initial": "a28798cf699b529d1de1dc9ae851877e88bcdb948aee7581c3e6a9f1e486248a",
+        "map": 0.050501111950373934,
+        "position": 0.01970031877934593
+      },
+      {
+        "frame": 55,
+        "reason": "step",
+        "iterations": 46,
+        "initial": "bcddaa726b95423f9974e33cdd805e4cb3e744783558d9a37a3798cc2273f279",
+        "map": 0.06210842977011582,
+        "position": 0.02010828480933081
+      },
+      {
+        "frame": 60,
+        "reason": "step",
+        "iterations": 35,
+        "initial": "a58a13a9756ce9b60dd53e0995de377b6ce1ad0e6b430792fbeaac76b8c8b8a2",
+        "map": 0.06941320416901221,
+        "position": 0.020505437176405003
+      },
+      {
+        "frame": 65,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "3459c886067fcd1b097e3cfe9af2cbc5e3fb5689b618a779db6661dc67288d40",
+        "map": 0.055068358347367924,
+        "position": 0.023226568311023824
+      },
+      {
+        "frame": 70,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "ff08163288e6b5a2599061f5cca63adecae0f48947c44cdf63aa7c6dc4f91eda",
+        "map": 0.055161487056348595,
+        "position": 0.02588775405589345
+      },
+      {
+        "frame": 75,
+        "reason": "step",
+        "iterations": 55,
+        "initial": "81855d4b63dce0f9209fde75b8e4ee56882d11854da1b52b4f6162b23e4add10",
+        "map": 0.06985253282295706,
+        "position": 0.02993893742025019
+      },
+      {
+        "frame": 80,
+        "reason": "step",
+        "iterations": 24,
+        "initial": "a2bb3663be0e2fdbea3ce44c9b230fdbe1492bd0f180b8987afa9e5c347c96f7",
+        "map": 0.06259432388789356,
+        "position": 0.03324898312401593
+      },
+      {
+        "frame": 85,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "c7f861df095153603b972c918cb792deb8442059585c4f4ce5950afe5e20fe6a",
+        "map": 0.06485715739439252,
+        "position": 0.037324753094890306
+      },
+      {
+        "frame": 90,
+        "reason": "step",
+        "iterations": 30,
+        "initial": "8f2ca0f89295bc5fcaada839607b67785f7894cbfd521609d01bd4fb1dc2b210",
+        "map": 0.06931759404877771,
+        "position": 0.0415922080898854
+      },
+      {
+        "frame": 95,
+        "reason": "step",
+        "iterations": 35,
+        "initial": "ab5c7dd9cbb1d3a006cd55b31f4cf8691b1ae1deeba971699b4de992b8b847a2",
+        "map": 0.06958636498948806,
+        "position": 0.0470661863391335
+      },
+      {
+        "frame": 100,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "37caf8b3f994af33236ad00f9d66bac3745ad1c7a814c52c9f2292eeabfe5e82",
+        "map": 0.07399986992081987,
+        "position": 0.04996911519906767
+      },
+      {
+        "frame": 105,
+        "reason": "step",
+        "iterations": 38,
+        "initial": "b6b6739840a7f3f0ad88f8697005a68663522f7b7fb5b3707eb38fcb433a8602",
+        "map": 0.07427346309557674,
+        "position": 0.05354542781149532
+      },
+      {
+        "frame": 110,
+        "reason": "step",
+        "iterations": 35,
+        "initial": "2d7d8b55202cc34c6ba5a7db05e4af7839b14b0dd59c43a2369b3b1e234f713a",
+        "map": 0.06586213269945254,
+        "position": 0.05719272485332535
+      },
+      {
+        "frame": 115,
+        "reason": "step",
+        "iterations": 49,
+        "initial": "22f33cc47ad8bd88fcaad6827602988a98982384febeff7755229a4e3ae39356",
+        "map": 0.0634307971784773,
+        "position": 0.05846489766031418
+      },
+      {
+        "frame": 120,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "c28eef682abb69825931a652b60209c5f98203a20ae9292a5910532da46c4d42",
+        "map": 0.07244403770667664,
+        "position": 0.059596137111891274
+      },
+      {
+        "frame": 125,
+        "reason": "step",
+        "iterations": 33,
+        "initial": "d350cbcbe1bc528dc2ba0e32f6e60b23d83ef02afb440d487fa181fb8218a7eb",
+        "map": 0.07081062842687157,
+        "position": 0.06175566872767548
+      },
+      {
+        "frame": 130,
+        "reason": "step",
+        "iterations": 22,
+        "initial": "f3398a62004418c6791e15f512dc1aa60387f886897bf04189a805e70c250a3b",
+        "map": 0.07051584856273796,
+        "position": 0.06218059369517049
+      },
+      {
+        "frame": 135,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "cfee8b44b0534b171b6a6621f5c8d0df15a30c2c063e830e72608d795c5eb359",
+        "map": 0.07849122588073576,
+        "position": 0.06293724652161671
+      },
+      {
+        "frame": 140,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "4ea3c7fba3b53d516430db154a72046271d51ef742162cdc48a2323270f51755",
+        "map": 0.0753540985475508,
+        "position": 0.06395855750144082
+      },
+      {
+        "frame": 145,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "a08678c13fab69937959d503da95fb2e5a918bf99a0b05f7d3793bd143212c8f",
+        "map": 0.07539275637104575,
+        "position": 0.06488481520423346
+      },
+      {
+        "frame": 150,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "8b182231369510c4fb7daafe5fb07403a7de0c1564a7530e1c57621894cbb6d4",
+        "map": 0.07978314467685498,
+        "position": 0.06564645009890593
+      },
+      {
+        "frame": 155,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "b806789d95aba217c1111ae312d47a6d4660c0c71635d94736e2cf676baa806c",
+        "map": 0.08131208074765833,
+        "position": 0.06610030230056033
+      },
+      {
+        "frame": 160,
+        "reason": "step",
+        "iterations": 30,
+        "initial": "128eacadec2a8e3702033947d6171b94d4c6280d781d2a846fd872ec6677e94b",
+        "map": 0.5470720958386942,
+        "position": 0.06699417969241908
+      },
+      {
+        "frame": 165,
+        "reason": "step",
+        "iterations": 68,
+        "initial": "e21048e467ad2726db3bbcef8623236e143a41bd9b5afd5d5dfa678381e1d8f7",
+        "map": 0.08684022514786888,
+        "position": 0.06781821709150802
+      },
+      {
+        "frame": 170,
+        "reason": "step",
+        "iterations": 33,
+        "initial": "58189f697126bb5500522397da239e3766d610bdc5efc0a847c8217bf24b2dfe",
+        "map": 0.08529996791783298,
+        "position": 0.06950332332372873
+      },
+      {
+        "frame": 175,
+        "reason": "step",
+        "iterations": 30,
+        "initial": "ac592223906276233dece7897ad81d79b1fe1dbe5968da8d87614bf5e9defe7d",
+        "map": 0.08643414595798819,
+        "position": 0.07125273753791413
+      },
+      {
+        "frame": 180,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "42f1c2df0012e471a9535919fec10bd2eac00756b955ced21768b1824ec2cab5",
+        "map": 0.09807523290557496,
+        "position": 0.07283898737202289
+      },
+      {
+        "frame": 185,
+        "reason": "step",
+        "iterations": 36,
+        "initial": "52c89712958a577538bee1f781af2a5415e54fb17105b3f8dca0c604a605a558",
+        "map": 0.09401040365500189,
+        "position": 0.07419052010503409
+      },
+      {
+        "frame": 190,
+        "reason": "step",
+        "iterations": 43,
+        "initial": "371a61acb91b178765cf7a5335dfb853eb05207f48b24caa72fab5eb7546743a",
+        "map": 0.08814110313506102,
+        "position": 0.07561445265011994
+      },
+      {
+        "frame": 195,
+        "reason": "step",
+        "iterations": 25,
+        "initial": "7facacf462f80ec755055ef03bbaeba350399b2dc5b66b1a4fc05bd83f654507",
+        "map": 0.08686329436640677,
+        "position": 0.07743817445954367
+      },
+      {
+        "frame": 200,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "29f88c81f45d995abb2459c762e72f0f178ff41f9c814e9481ec3ef69e432337",
+        "map": 0.08609427388891033,
+        "position": 0.07859320452126274
+      },
+      {
+        "frame": 205,
+        "reason": "step",
+        "iterations": 31,
+        "initial": "64b28ac831366533998eca4ba0303d6d6340ab00618358dd1fe70fa3fc85ea2d",
+        "map": 0.08829369243027102,
+        "position": 0.07997756322532873
+      },
+      {
+        "frame": 210,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "623a15be5ff38acdfddd58a123147391af2f88fc4ae0e0ad192c660010805c24",
+        "map": 0.08848711841699304,
+        "position": 0.08130414300969488
+      },
+      {
+        "frame": 215,
+        "reason": "step",
+        "iterations": 54,
+        "initial": "ffcd4485ed1a2dc1b480f3f938182e496d2eaff68c84ae3e54b885154ec7c542",
+        "map": 0.08911816577562359,
+        "position": 0.08248028087871624
+      },
+      {
+        "frame": 220,
+        "reason": "step",
+        "iterations": 27,
+        "initial": "a49b62f2a834481e3a8b60c250750b4598baeb91c1197db4a10a6f8fa1cbd6aa",
+        "map": 0.08841939543622793,
+        "position": 0.082951297106675
+      },
+      {
+        "frame": 225,
+        "reason": "step",
+        "iterations": 48,
+        "initial": "1cec5494cde59db5a14a9c29d802d52446a1f75c9a1b4ede6e87fa73dd88c21a",
+        "map": 0.08886172103474316,
+        "position": 0.08359819925671771
+      },
+      {
+        "frame": 230,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "244f70bdde1d6bad7559e719448d0dcc90470e05b98d3d86e2a07565574c21c4",
+        "map": 0.08944576242968831,
+        "position": 0.0842518793218948
+      },
+      {
+        "frame": 235,
+        "reason": "step",
+        "iterations": 55,
+        "initial": "6fb9cf8f3a0a5d5e4a6133b49a99c6f70dd644b91454d55372c56447a1bf7c96",
+        "map": 0.08892926117974265,
+        "position": 0.08500561418187332
+      },
+      {
+        "frame": 240,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "ddec273cc762635942387085404f506520bd7c341a9a432a75f545ba969e746d",
+        "map": 0.0899768640666689,
+        "position": 0.08603470593525053
+      },
+      {
+        "frame": 245,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "c6d34d3f98b3afc338a5a9c91943dbe6315a0a036425ae23317c354fb39b5461",
+        "map": 0.09060192000939557,
+        "position": 0.08679092092819476
+      },
+      {
+        "frame": 250,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "dd5f3f9ff2c5984a0d564d40091d52e9f41f902d899df4009a3feef1e85447b2",
+        "map": 0.09053644024479897,
+        "position": 0.08793905335602072
+      },
+      {
+        "frame": 255,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "d9f24871a878cf1070c191b6e6bb94cc661d69b64f5253d560fe07eec63f2af7",
+        "map": 0.09130043593217325,
+        "position": 0.08931886527484681
+      },
+      {
+        "frame": 260,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "cd252eff64f04fe7436d684db88d65f4d2d93e110aa5ad64c7a59db514e1348a",
+        "map": 0.09158994701576474,
+        "position": 0.08987673013369768
+      },
+      {
+        "frame": 265,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "b40727ce815e887e004ccc1fc2326c5d81973900e5ea61d619412ab8edd8a221",
+        "map": 0.09388421441456041,
+        "position": 0.09073549663208186
+      },
+      {
+        "frame": 270,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "a23d25ecd4db79a3aab4fe7969388438a707c9b0cd64162b5dba78e157df98e0",
+        "map": 0.09467547050324374,
+        "position": 0.0915292704628614
+      },
+      {
+        "frame": 275,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "5924ae8ee58e2d479ce5a04da8018a9b71a061209358e6fabf23be22dfb61663",
+        "map": 0.09775458681508532,
+        "position": 0.09245553378318462
+      },
+      {
+        "frame": 280,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "d5cb468abb23b8884b822fb1dd6af78743e08b6394eee25532ea5703e9b26ddc",
+        "map": 0.09458744461899701,
+        "position": 0.09323984533957157
+      },
+      {
+        "frame": 285,
+        "reason": "step",
+        "iterations": 34,
+        "initial": "b44aa968981961bf29c380c5cde538e4dc4ffcfd9b612c6a1b911951b9cfc671",
+        "map": 0.0977946756791526,
+        "position": 0.09388864095193061
+      },
+      {
+        "frame": 290,
+        "reason": "step",
+        "iterations": 22,
+        "initial": "9f53a0caeeff63bddf59fc86faceb8cec7435e00d6e98e7c24b0d46a9bb6887e",
+        "map": 0.10135416822219408,
+        "position": 0.09431249714460384
+      },
+      {
+        "frame": 295,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "1383a1bbbe69f04bb345afb40cb90dfb0aa8a8bb6c9ee9cc722d4a2f1e397271",
+        "map": 0.09743633695457528,
+        "position": 0.09466173896705633
+      },
+      {
+        "frame": 300,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "ad379949c35c1b13b57adcb0f8f897ed6c4c3e268df1fd7b223844cfe02436c6",
+        "map": 0.1035171909843534,
+        "position": 0.0953020450384342
+      },
+      {
+        "frame": 305,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "8e8563b1aa75320acc7c6ce6ab5557f929768180b99c8ce0708ca5f725a50eda",
+        "map": 0.09627192628353057,
+        "position": 0.09562541990900174
+      },
+      {
+        "frame": 310,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "7d8a435e6a0323b3e5075e80f18fd476d4d46d1d6d86679b07ad4997b663dc11",
+        "map": 0.10055658241838611,
+        "position": 0.09613190779520886
+      },
+      {
+        "frame": 315,
+        "reason": "step",
+        "iterations": 35,
+        "initial": "8a535abb0e6a533a9c2047537a176c5e054484c61e09f54f15de637ff69fe37d",
+        "map": 0.09757055634743839,
+        "position": 0.09635755444041504
+      },
+      {
+        "frame": 320,
+        "reason": "step",
+        "iterations": 36,
+        "initial": "5000090d6346f2975b338e64db7c4488f95057f202604c645d174537eb9fe9e8",
+        "map": 0.09841645887065847,
+        "position": 0.09670757149463792
+      },
+      {
+        "frame": 325,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "32404bca522b8fcdb083a77b7d5a33c10dde092c5a8d22523d6b6a7b125c4ff9",
+        "map": 0.09712017551231678,
+        "position": 0.09692531926654752
+      },
+      {
+        "frame": 330,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "a2b1440fc2ba4b3ef0220df9e659b0257e6323dfba7e7711cd5ac136bef3dd55",
+        "map": 0.09877773869159585,
+        "position": 0.09731052818266009
+      },
+      {
+        "frame": 335,
+        "reason": "step",
+        "iterations": 45,
+        "initial": "6fdc8b32df930fe94ddad7d852ea5f2971b381150ffb31fa3f15591d40b7ff8c",
+        "map": 0.1038245798284984,
+        "position": 0.0977817524639872
+      },
+      {
+        "frame": 340,
+        "reason": "step",
+        "iterations": 30,
+        "initial": "374c13bb5963a34bbe1a0e34fb2293666b823326aa20ae39baa51e6c681187e5",
+        "map": 0.09780814467947958,
+        "position": 0.09804215453979968
+      },
+      {
+        "frame": 345,
+        "reason": "step",
+        "iterations": 42,
+        "initial": "4678c468ba694972ef51528c6b5785a7f2120b8daf6a46fb50014b015a754837",
+        "map": 0.09842128756483719,
+        "position": 0.09829422506419433
+      },
+      {
+        "frame": 350,
+        "reason": "step",
+        "iterations": 27,
+        "initial": "96d5039ac5175055478659ace3af794baeef32b4b3e2ccc811cfc372ad777b05",
+        "map": 0.10009570449572278,
+        "position": 0.0983876257332164
+      },
+      {
+        "frame": 355,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "d5300652e0240145b7f54f2fd0c673ea3b60cf4dfafa9850baa87d185c96d470",
+        "map": 0.09832886689466386,
+        "position": 0.09838117475662879
+      },
+      {
+        "frame": 360,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "21a1dc39f948ece01cc163daae968eae372bc235854298d58d96ef199d173ad5",
+        "map": 0.09678331845028738,
+        "position": 0.09858420306420364
+      },
+      {
+        "frame": 365,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "9e2998d9d491cbe65a9bbd2ae37a280d05eeb225382f1bae1443f9a72f36145b",
+        "map": 0.09850158499415909,
+        "position": 0.09871588080475388
+      },
+      {
+        "frame": 370,
+        "reason": "step",
+        "iterations": 39,
+        "initial": "1bbf7b78ef67590687c9d86b9c8041b433eb4c408db10c34db52882267d0383f",
+        "map": 0.09746475234366304,
+        "position": 0.0986067865590364
+      },
+      {
+        "frame": 375,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "6a93546ea18fe75beef55f596c35461c2075cce3ea6dbcbe2c163c3a04fd2229",
+        "map": 0.10128053590363299,
+        "position": 0.09854914995478208
+      },
+      {
+        "frame": 380,
+        "reason": "step",
+        "iterations": 35,
+        "initial": "ff8c2028f6d28be4c486eec33ba71835f9a321f3f4defb03a24bc0bbef53df9a",
+        "map": 0.09627103769701226,
+        "position": 0.09843231601903163
+      },
+      {
+        "frame": 385,
+        "reason": "step",
+        "iterations": 24,
+        "initial": "ea1aec45bc8d8ae73f98ab0669407bd5e58c78bee8a085f3506ae0975d5b7ca9",
+        "map": 0.0955855446825589,
+        "position": 0.09843334350899216
+      },
+      {
+        "frame": 390,
+        "reason": "step",
+        "iterations": 33,
+        "initial": "11262a2eb0072b66e1a716c74581b8f633a2c3acd0b21be163f903927dcfbe24",
+        "map": 0.09458863366729506,
+        "position": 0.09834188215297551
+      },
+      {
+        "frame": 395,
+        "reason": "step",
+        "iterations": 22,
+        "initial": "1cdd966b5f4c938ffeb94f6e44d175aac173ebe65f2a805703ffa09018f72c58",
+        "map": 0.0947085590648213,
+        "position": 0.0982510830640998
+      },
+      {
+        "frame": 400,
+        "reason": "step",
+        "iterations": 43,
+        "initial": "7d9d1fcc74f16d69e69f64d2853ec374763b025f04835b1e5aa6b7bb86dac3f1",
+        "map": 0.09781573305591096,
+        "position": 0.09812895873170048
+      },
+      {
+        "frame": 405,
+        "reason": "step",
+        "iterations": 41,
+        "initial": "82f2da359e0234e693403f61dfbe0bd6dcd859a44856d17a13e21f27baa48d3f",
+        "map": 0.10061434479266639,
+        "position": 0.09790274433097697
+      },
+      {
+        "frame": 410,
+        "reason": "step",
+        "iterations": 22,
+        "initial": "99ab9f276fea6083b26a08f1601f16fe59530cdd65c3f7cb317d7e23d31b12d4",
+        "map": 0.0974328107779653,
+        "position": 0.09764034153210548
+      },
+      {
+        "frame": 415,
+        "reason": "step",
+        "iterations": 25,
+        "initial": "3d060f2a0e117d56ae3455c831f892ac0ed2581734b57a5fba19b430b93f24c6",
+        "map": 0.09673438039928821,
+        "position": 0.09742171763965526
+      },
+      {
+        "frame": 420,
+        "reason": "step",
+        "iterations": 44,
+        "initial": "b48572e1038b6cdbee66754b56d5ec2da0e72f3ddeb6178e6090f2770155956a",
+        "map": 0.09406785042519632,
+        "position": 0.09708872513719928
+      },
+      {
+        "frame": 425,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "b4cf989432f9a550cf22181c5e7d8de1d0943e31df870f92590e623d3d3b0c39",
+        "map": 0.09327614800452816,
+        "position": 0.09683736703495999
+      },
+      {
+        "frame": 430,
+        "reason": "step",
+        "iterations": 27,
+        "initial": "4edb68b9a189d67be6c35512d994a5a7d8c71b281dc0d4d349d0adfb54186816",
+        "map": 0.10189583389556245,
+        "position": 0.09647046030917951
+      },
+      {
+        "frame": 435,
+        "reason": "step",
+        "iterations": 29,
+        "initial": "3aebca07fd994090e1fb7626fc5144d305f35293db8c61813351883c95be5b02",
+        "map": 0.09838416515395694,
+        "position": 0.09614987625698837
+      },
+      {
+        "frame": 440,
+        "reason": "step",
+        "iterations": 49,
+        "initial": "bb811287e43a2e991be6b4f2986c6929b23fc48cf47e1c9809e12aefd7afe991",
+        "map": 0.09725311647929917,
+        "position": 0.09589595055234004
+      },
+      {
+        "frame": 445,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "a0cb20e9824a759a4bef118d7c587fb8480186ab1cf92b1dc4d7fc0b79e0d20a",
+        "map": 0.09303807689027281,
+        "position": 0.09561715923524297
+      },
+      {
+        "frame": 450,
+        "reason": "step",
+        "iterations": 48,
+        "initial": "8342eb7de0ce33c386b684a674a4b0769d2343380dd202b391aea2b3fef3e488",
+        "map": 0.09093748890965613,
+        "position": 0.09538303841097631
+      },
+      {
+        "frame": 455,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "16ccaefe553692c92cdc29aee8ebca3ace08683aac787a3045a361bed9052655",
+        "map": 0.09289060898390386,
+        "position": 0.09522049646014694
+      },
+      {
+        "frame": 460,
+        "reason": "step",
+        "iterations": 44,
+        "initial": "9e6c7378c441d3705998d3f80893d0a4a726f247f1960d384c1f4c093d4759a6",
+        "map": 0.09411389481877926,
+        "position": 0.09506137289771378
+      },
+      {
+        "frame": 465,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "b1ed3a9f251a5d95127e677d432c060b40c759994019caac1f6a19002c4b8203",
+        "map": 0.09237265735294883,
+        "position": 0.09483503407165725
+      },
+      {
+        "frame": 470,
+        "reason": "step",
+        "iterations": 34,
+        "initial": "ba3788c538e365b3bc5ec45b08c3d997475b329bfccdffb33b06de886b24d00d",
+        "map": 0.09571603663874716,
+        "position": 0.09479320158903158
+      },
+      {
+        "frame": 475,
+        "reason": "step",
+        "iterations": 52,
+        "initial": "5c5971ac5275b3851b57d4c5599e8e9086c73584b58ef2e07ee48df933ce6f0d",
+        "map": 0.09258835430803122,
+        "position": 0.0947189802107189
+      },
+      {
+        "frame": 480,
+        "reason": "step",
+        "iterations": 26,
+        "initial": "ef5087f5a00010e155847fbed5267c2beb9b27327783a48ab81d6ffc5ac95506",
+        "map": 0.09336839853350438,
+        "position": 0.09460599358390524
+      },
+      {
+        "frame": 485,
+        "reason": "step",
+        "iterations": 37,
+        "initial": "8c53124a348abb43a8fabcba732132e1be6cdb84128f0af5f26262a3257c6f03",
+        "map": 0.0953310357232416,
+        "position": 0.09443841631220619
+      },
+      {
+        "frame": 490,
+        "reason": "step",
+        "iterations": 30,
+        "initial": "d5a391dc73502b85f1fc8676c2dbd93ddc2df5a94cdd9ff08a49142a1db49473",
+        "map": 0.09135356255451926,
+        "position": 0.09433021672956216
+      },
+      {
+        "frame": 495,
+        "reason": "step",
+        "iterations": 24,
+        "initial": "db9ab6108981ab798c98082fc413060eb21e6a0c0af72e674903ed81f46a84cd",
+        "map": 0.09229300237556284,
+        "position": 0.09419795901871887
+      },
+      {
+        "frame": 500,
+        "reason": "step",
+        "iterations": 55,
+        "initial": "f238ca0a6d384d962e354b7c8e4dac11dd9cc9e32d66a960c50bd08e17ccb5d0",
+        "map": 0.09501525173039341,
+        "position": 0.09415082767204343
+      },
+      {
+        "frame": 505,
+        "reason": "step",
+        "iterations": 28,
+        "initial": "6d50304fa3ec146ed11928a30d277291b3e6729e0b46378efb312b6c371c923b",
+        "map": 0.09268385986346242,
+        "position": 0.09405879412766589
+      },
+      {
+        "frame": 510,
+        "reason": "step",
+        "iterations": 37,
+        "initial": "9da205b34fca9c16e57505aba923050c30ecfdf1053941d4959aed4796dc47f0",
+        "map": 0.09251227932216664,
+        "position": 0.09410502326429807
+      },
+      {
+        "frame": 515,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "940505ca8423f34362e95b41865adbf59f585251ae46b4a45bc5de97e72078b7",
+        "map": 0.09278501257208918,
+        "position": 0.09404425425102432
+      },
+      {
+        "frame": 520,
+        "reason": "step",
+        "iterations": 23,
+        "initial": "06f6517c8d40d6c7533e590b3840327761de1c0b4475a83c7fdaa7507d2f9b91",
+        "map": 0.09245813004135724,
+        "position": 0.09408624217286135
+      },
+      {
+        "frame": 525,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "217782a2d981588749a520dcc654039541cc38a141b5672ffda1a0912db8cbf6",
+        "map": 0.091995621694225,
+        "position": 0.09411450564104495
+      },
+      {
+        "frame": 530,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "eb63be75a08eee98f35d1559e10a42136a12c8ccf1a5d5f977176ca30fdf410e",
+        "map": 0.09307432555006663,
+        "position": 0.09425625878702326
+      },
+      {
+        "frame": 535,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "980af36770bfd291302a10819a9532ca6c401592ed38a656e3841509ec882265",
+        "map": 0.09246824765821185,
+        "position": 0.09435273409405297
+      },
+      {
+        "frame": 540,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "70966dd4d68e5cf4df9cd2dfda00aa86596d494533346fdbec917d986e5ae528",
+        "map": 0.09160364398663265,
+        "position": 0.09432990880511645
+      },
+      {
+        "frame": 545,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "9bf5f3a7f7ddc432ad7f4f9503879cb4412bd08425baea989914b580f52dc1ec",
+        "map": 0.36870307192517376,
+        "position": 0.09436500878949335
+      },
+      {
+        "frame": 550,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "3c20b14a63d9a6ca76ef4b0967e8494c44f1116d5ec5725b84947b6d09601354",
+        "map": 0.09133512048383106,
+        "position": 0.09439057211743024
+      },
+      {
+        "frame": 555,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "c0a4ed90254408099858701854c092b77b218b3231681bcdbd6186fd4e9d063a",
+        "map": 0.3560739653273169,
+        "position": 0.09430090885127729
+      },
+      {
+        "frame": 560,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "3aee5a7aade4a1c7605342b590fa1f2314e11d0f7429b74dcfa063de4a6d60a3",
+        "map": 0.09115625938090557,
+        "position": 0.0943747177284982
+      },
+      {
+        "frame": 565,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "c310f93627a40c2c268f37b303d954f8c50000ff8d340f74c3807a9920d5acf5",
+        "map": 0.09142237156284279,
+        "position": 0.09437860359388926
+      },
+      {
+        "frame": 570,
+        "reason": "step",
+        "iterations": 34,
+        "initial": "0a041a1432a04d498812a10dc507e4496886ac2a687876fa29bafe5a7689644e",
+        "map": 0.11350998012681919,
+        "position": 0.11574575050183551
+      },
+      {
+        "frame": 575,
+        "reason": "step",
+        "iterations": 24,
+        "initial": "24c3734fd10845ba325cbb1a8f8803daf97e45c2b841cfc826041009ffd5cc3c",
+        "map": 0.10904903428716678,
+        "position": 0.1108183059660978
+      },
+      {
+        "frame": 580,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "57b59576678509c808341a22f001c911a7f90272dec53fe693d39c6ba704f9a6",
+        "map": 0.04722342278074891,
+        "position": 0.048299965902455694
+      },
+      {
+        "frame": 585,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "5a18d6b302b89aa8ea99ff93b283ef20704029cb561952cf4733ab68abc2d9d4",
+        "map": 0.06056534129820606,
+        "position": 0.0612476253360246
+      },
+      {
+        "frame": 590,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "351716430c8b15550edd6f944212703b87c59749eeb01cde89d9006852219412",
+        "map": 0.054153059387662454,
+        "position": 0.054846871821898624
+      },
+      {
+        "frame": 595,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "9f2818a5015a4e84be2d793e7c95f03b76ee8b7c96e143391eed66c5adce98fd",
+        "map": 0.04192381544481085,
+        "position": 0.04328782369040779
+      },
+      {
+        "frame": 600,
+        "reason": "step",
+        "iterations": 21,
+        "initial": "1533b8cc58c495fbcb992c4077d4e09733e8905318d3397cec03bd878f265b70",
+        "map": 0.050265903392442114,
+        "position": 0.050885401591797594
+      },
+      {
+        "frame": 605,
+        "reason": "step",
+        "iterations": 20,
+        "initial": "7017644faeefc554ce5521b5dc2318ed8d1b0e942b10a5fad35192250a2f4b7c",
+        "map": 0.0649423904563666,
+        "position": 0.06485027290872669
+      },
+      {
+        "frame": 610,
+        "reason": "step",
+        "iterations": 20,
+        "initial": "be0891b57ec3b7261427dde670511777ea5fe20dfd3a5cf3ecb65222574397eb",
+        "map": 0.08286539745799289,
+        "position": 0.08209906488080926
+      },
+      {
+        "frame": 615,
+        "reason": "step",
+        "iterations": 20,
+        "initial": "a77a0233632f35d0773a8f3d1b149c8720a15d71850750d8125bf9bb00a84223",
+        "map": 0.04987618237618065,
+        "position": 0.04995155773374225
+      },
+      {
+        "frame": 616,
+        "reason": "step",
+        "iterations": 20,
+        "initial": "afcb1711fb8b97ea2b4ae34ce61e606f6039f425daa842fd5bf224f3c6150a57",
+        "map": 0.04194524938532809,
+        "position": 0.042459115973019726
+      }
+    ]
+  }
+}

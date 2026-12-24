@@ -1,0 +1,5 @@
+# Deterministic verification only. No development or holdout seeds.
+phi0: 16.0
+epsilon: 0.25
+r0: 10.0
+gamma: 0.7

@@ -1,0 +1,41 @@
+# Groups are disjoint on validation. D reuses V1 geometry, never its seeds.
+development: [17011, 17023, 17047]
+validation: [18011, 18023, 18047, 18071, 18097]
+groups:
+  V1: [T1-S0, T1-L-R12, E4-A-L]
+  V2: [T1-S0-6m, T1-R-R12, T1-L-R20, T1-R-R20, T1-L-R9p125, T1-R-R9p125, T1-L-R6, T1-R-R6]
+  V3: [E4-A-R, E4-B-L, E4-B-R, E4-C-L, E4-C-R, E4-D-L, E4-D-R]
+  V4: [E4-X1-L, E4-X1-R, E4-X2-L, E4-X2-R]
+  V5: [T3-Autocross-Holdout-2027]
+  V6a: [rule_accel_2027]
+  V6b: [rule_skidpad_2027]
+scenarios:
+  clean: {}
+  isolated: {swap: 0.15, minimum: 10, frames: 1}
+  burst: {swap: 0.30, minimum: 10, frames: 3}
+  nearest: {swap: 0.10, minimum: 0, frames: 3, mode: nearest_other}
+  far_outlier: {offset: 0.10, minimum: 10, amplitude: [0.6, 0.8]}
+  dropout: {drop: 0.30}
+  drift: {ar: 0.18, phi: 0.9}
+  mixed: {drop: 0.30, ar: 0.18, phi: 0.9, swap: 0.15, minimum: 10, frames: 3}
+models: [M1, M2, M2b, M3, M4, M4b, M5]
+methods: [GN, LM]
+short_methods: [SLSQP, GN, LM]
+short_frames: [5, 10, 20]
+fixed: {phi0: 16.0, epsilon: 0.25, r0: 10.0, gamma: 0.7}
+sensitivity:
+  M4: {phi0: [4, 9, 16, 25, 36]}
+  M5:
+    phi0: [9, 16, 25, 36]
+    r0: [8, 10, 12, 15]
+    gamma: [0.3, 0.5, 0.7, 1.0]
+    epsilon: [0.10, 0.25, 0.50]
+solver: {max_iter: 240, tol: 1.0e-9}
+look: {stride: 5, tolerance: 0.30, confirm: 2}
+# Synthetic choices beyond the 2027 V1 layout dimensions.
+venue:
+  front_offset_m: 0.0
+  line_marker_offset_m: 0.5
+  exit_length_m: 15.0
+  gate_station_m: 12.0
+  outer_opening_half_deg: 60.0

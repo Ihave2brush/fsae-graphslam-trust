@@ -1,0 +1,15 @@
+seeds: [11, 23, 47, 71, 97]
+selection_seed_offset: 10000
+repeats: 3
+bootstrap_samples: 5000
+bootstrap_seed: 20261216
+rho: [0, 0.05, 0.1, 0.25, 0.5, 0.75, 1]
+ga_rho: [0.1, 0.5]
+# Absolute paired degradation, position m / heading rad / map m
+allowances: [[0.005,0.0005,0.005], [0.01,0.001,0.01], [0.02,0.002,0.02]]
+e3_budgets: [80,160,320]
+e3_kkt_budget: 160
+e4_budgets: [160,320]
+e4_accel: 3.0
+e4_braking: 4.0
+e4_mesh_m: 0.01

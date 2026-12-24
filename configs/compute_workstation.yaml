@@ -1,0 +1,47 @@
+# 本機工作站運算與加速配置（實測依據見 results/runs/20261208-phase0-09/）
+# 數值核心一律維持 float64，硬體加速僅改變算力後端，不改變數學模型與容差。
+profile_name: workstation_9950x_rtx5090
+checked_on: "2026-12-08"
+
+container:
+  base_image: pytorch/pytorch:2.7.1-cuda12.8-cudnn9-runtime
+  project_image: fsae-graphslam:cuda128
+  run_wrapper: scripts/docker_run.sh
+  non_root_user_mapping: true
+  gpu_passthrough: true
+  ipc_mode: host
+
+cpu:
+  model: AMD Ryzen 9 9950X 16-Core Processor
+  physical_cores: 16
+  logical_threads: 32
+  bench_blas_threads: 1
+  sweep_workers: 16
+  sweep_blas_threads_per_worker: 1
+
+gpu:
+  model: NVIDIA GeForce RTX 5090
+  vram_mib: 32607
+  cuda_compute_capability: "12.0"
+  default_dtype: float64
+  # 實測結果：
+  # - 批次 slogdet/cholesky 在 RTX 5090 FP64 可達 6x-15x 加速。
+  # - 批次 eigvalsh 在 n <= 32 走 CUDA 較快，但 n > 32 會退化至慢速路徑（比 CPU 慢逾 10x），
+  #   因此超過維度上限時強制改由 CPU 計算。
+  batched_slogdet_min_batch: 256
+  batched_slogdet_min_total_work: 65536
+  batched_eigvalsh_min_batch: 128
+  batched_eigvalsh_max_dim: 32
+  single_cholesky_min_dim: 700
+
+solvers:
+  p1_small_graph_linear: dense_cholesky_cpu_1t
+  p1_medium_large_linear: schur_complement_banded_or_sparse_cpu
+  p2_exact_batch_backend: auto_cuda_fp64
+  p2_greedy_strategy: rank2_woodbury_lazy_cpu_numba
+  p2_relaxation_solver: cvxpy_clarabel
+
+ros2:
+  in_optimization_loop: false
+  offline_bridge_image: ros:humble-ros-base
+  note: "核心模擬、P1 與 P2 採純 Python/NumPy 介面避免 DDS/IPC 開銷；實車 rosbag2 匯入另以獨立 ROS 2 容器離線轉換為 Dataset。"

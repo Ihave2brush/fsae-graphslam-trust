@@ -1,0 +1,32 @@
+# Layer 0 相機參數來源。角度為完整視角；幀率為原廠特定輸出模式的上限。
+model: VCM-AR0234-C-S83-IR
+manufacturer: TechNexion
+source_url: https://www.technexion.com/shop/usb-vision/usb3-cameras/vcm/vcm-ar0234-c-s83-ir/
+checked_on: "2026-12-07"
+manufacturer_specs:
+  sensor: onsemi AR0234
+  active_pixels_wh: [1920, 1200]
+  pixel_pitch_um: [3.0, 3.0]
+  shutter: global
+  color: true
+  lens_focal_length_mm: 3.9
+  lens_f_number: 2.8
+  fov_full_deg: {horizontal: 73.4, vertical: 50.1, diagonal: 82.8}
+  fov_relative_tolerance_percent: 5
+  imu: LSM6DSO16IS
+  max_fps_by_mode:
+    - {width: 1920, height: 1200, UYVY: 60, MJPEG: 100}
+    - {width: 1920, height: 1080, UYVY: 60, MJPEG: 100}
+    - {width: 1280, height: 720, UYVY: 120, MJPEG: 120}
+    - {width: 640, height: 480, UYVY: 120, MJPEG: 120}
+# 模擬器實作時，平面可視扇形讀取 fov_full_deg.horizontal，以半角判定。
+# 下列欄位待量測；合成情境可另給有明確標記的假設，不把 null 當零。
+measured:
+  capture_mode: null
+  intrinsics_and_distortion: null
+  camera_to_vehicle_transform: null
+  effective_horizontal_fov_deg: null
+  effective_cone_range_m: null
+  observation_rate_hz: null
+  observation_latency_s: null
+  bev_bias_and_covariance_by_range_bearing: null

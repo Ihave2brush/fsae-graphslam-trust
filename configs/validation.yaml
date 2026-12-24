@@ -1,0 +1,16 @@
+# Frozen before E4.1. Magnitudes in metres per axis for pulse and AR.
+seeds: [211, 223, 227]
+independent: [307, 311, 313]
+track: [401, 409, 419]
+rates: [10, 30, 50, 70, 80, 90, 95, 100]
+cases:
+  clean: {}
+  outlier05: {outlier: 0.05, amplitude: 0.6}
+  outlier10: {outlier: 0.10, amplitude: 0.6}
+  outlier20: {outlier: 0.20, amplitude: 0.6}
+  pulse_low: {pulse: 0.10, amplitude: 0.175}
+  pulse_high: {pulse: 0.10, amplitude: 0.35}
+  ar_low: {ar: 0.09, phi: 0.9}
+  ar_high: {ar: 0.18, phi: 0.9}
+  drop10: {drop: 0.10}
+  drop30: {drop: 0.30}

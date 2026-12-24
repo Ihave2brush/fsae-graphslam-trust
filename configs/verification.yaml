@@ -1,0 +1,6 @@
+steps: [1.e-5, 1.e-6, 1.e-7]
+atol: 1.e-7
+rtol: 1.e-5
+recovery: 1.e-6
+pose_offset: [0, 0.2, 0.08726646259971647]
+landmark_offset: [0.3, -0.1]

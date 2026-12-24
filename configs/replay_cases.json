@@ -1,0 +1,7 @@
+{
+  "burst": ["T1-S0", "burst", 18097],
+  "isolated": ["T3-Autocross-Holdout-2027", "isolated", 18011],
+  "clean": ["T3-Autocross-Holdout-2027", "clean", 18011],
+  "drift": ["T3-Autocross-Holdout-2027", "drift", 18011],
+  "circuit": ["T4-Trackdrive-Holdout-2027", "burst", 20097]
+}

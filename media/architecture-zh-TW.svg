@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="424" viewBox="0 0 1120 424" role="img" aria-labelledby="title"><title id="title">GraphSLAM 估計與評估流程</title><rect width="100%" height="100%" rx="18" fill="#102932"/><g font-family="Arial, Noto Sans CJK TC, sans-serif">
+<text x="28" y="43" fill="#67e3bc" font-size="16" font-weight="700" text-anchor="start">01   /   模擬量測</text>
+<text x="320" y="43" fill="#67e3bc" font-size="16" font-weight="700" text-anchor="start">02   /   觀測模型</text>
+<text x="750" y="43" fill="#67e3bc" font-size="16" font-weight="700" text-anchor="start">03   /   狀態估計</text>
+<rect x="28" y="78" width="232" height="204" rx="12" fill="#193943" stroke="#365762"/>
+<text x="48" y="122" fill="white" font-size="23" font-weight="700" text-anchor="start">里程計</text>
+<text x="48" y="155" fill="#f3fcfd" font-size="19" font-weight="500" text-anchor="start">＋ 角錐觀測</text>
+<text x="48" y="210" fill="#b1cbd0" font-size="17" font-weight="500" text-anchor="start">三個模型共用</text>
+<text x="48" y="234" fill="#b1cbd0" font-size="17" font-weight="500" text-anchor="start">相同量測與初值</text>
+<rect x="320" y="68" width="364" height="54" rx="12" fill="#193943" stroke="#ff9d97"/>
+<text x="339" y="102" fill="#ff9d97" font-size="21" font-weight="700" text-anchor="start">標準 GraphSLAM</text>
+<rect x="320" y="137" width="364" height="54" rx="12" fill="#193943" stroke="#ccb5ff"/>
+<text x="339" y="171" fill="#ccb5ff" font-size="21" font-weight="700" text-anchor="start">KIT Huber</text>
+<rect x="320" y="206" width="364" height="94" rx="12" fill="#12483f" stroke="#67e3bc"/>
+<text x="339" y="240" fill="#67e3bc" font-size="21" font-weight="700" text-anchor="start">距離感知 GraphSLAM</text>
+<text x="339" y="273" fill="white" font-size="18" font-weight="500" text-anchor="start">解析消去每筆觀測的可靠度</text>
+<path d="M260 180H289V95H316 M289 164H316 M289 180V253H316 M684 95H716V253H684 M684 164H716 M716 180H747" fill="none" stroke="#7aa1ad" stroke-width="2" stroke-linejoin="round"/>
+<path d="M309 89l7 6-7 6" fill="none" stroke="#7aa1ad" stroke-width="2" stroke-linejoin="round"/>
+<path d="M309 158l7 6-7 6" fill="none" stroke="#7aa1ad" stroke-width="2" stroke-linejoin="round"/>
+<path d="M309 247l7 6-7 6" fill="none" stroke="#7aa1ad" stroke-width="2" stroke-linejoin="round"/>
+<path d="M740 174l7 6-7 6" fill="none" stroke="#7aa1ad" stroke-width="2" stroke-linejoin="round"/>
+<rect x="750" y="78" width="342" height="204" rx="12" fill="#193943" stroke="#365762"/>
+<text x="772" y="123" fill="white" font-size="23" font-weight="700" text-anchor="start">求解因子圖</text>
+<text x="772" y="158" fill="#b1cbd0" font-size="19" font-weight="500" text-anchor="start">主實驗採 Gauss–Newton</text>
+<text x="772" y="211" fill="#f3fcfd" font-size="20" font-weight="500" text-anchor="start">估計車輛軌跡</text>
+<text x="772" y="239" fill="#f3fcfd" font-size="20" font-weight="500" text-anchor="start">與角錐地圖</text>
+<path d="M921 282V336 M915 329l6 7 6-7" fill="none" stroke="#67e3bc" stroke-width="2" stroke-linejoin="round"/>
+<text x="30" y="367" fill="white" font-size="20" font-weight="700" text-anchor="start">模擬真值</text>
+<text x="30" y="394" fill="#b1cbd0" font-size="17" font-weight="500" text-anchor="start">評估時使用，求解器無法讀取</text>
+<path d="M393 371H525 M518 365l7 6-7 6" fill="none" stroke="#67e3bc" stroke-width="2" stroke-linejoin="round"/>
+<rect x="530" y="338" width="562" height="65" rx="12" fill="#14453f" stroke="#67e3bc"/>
+<text x="811" y="378" fill="#67e3bc" font-size="21" font-weight="700" text-anchor="middle">評估地圖與車輛位置 RMSE</text>
+</g></svg>

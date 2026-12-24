@@ -1,0 +1,14 @@
+# Exploratory data only. No holdout or formal sweep.
+seeds: [101, 103, 107]
+scenes: [straight, R12, hairpin]
+cases:
+  clean: {}
+  outlier: {outlier: 0.08, amplitude: 0.6}
+  pulse: {pulse: 0.10, amplitude: 0.35}
+  correlated: {ar: 0.18, phi: 0.9}
+  dropout: {drop: 0.3}
+risk: {window: 4., low: 2., high: 5., unknown: 0.5}
+design: {far: 0.1, penalty: 0.1, target: 0.5}
+huber: 2.
+retention: 0.5
+lookahead: {stride: 5, width: 5., tolerance: 0.3, required: 0.5}

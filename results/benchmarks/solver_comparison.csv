@@ -1,0 +1,4 @@
+solver,total,converged,common,median_ms,median_I_per_s
+GN,54,54,13,10.08670600,32.96028583
+LM,54,13,13,20.46577200,17.96728144
+SLSQP,54,54,13,185.51733300,1.85414140

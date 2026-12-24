@@ -1,0 +1,10 @@
+{
+ "run":"20261221-trust-final",
+ "workers":12,
+ "validation":["E4-A-L","E4-A-R","T1-R-R6","T3-Autocross-Holdout-2027","rule_accel_2027"],
+ "seeds":[19011,19023,19047],
+ "trackdrive":[20011,20023,20047,20071,20097],
+ "continuous":["clean","burst","mixed"],
+ "models":["M1","M2","M4","M5","M5-CAL"],
+ "cal":{"phi0":16,"epsilon":0.25,"r0":15,"gamma":1.5}
+}
